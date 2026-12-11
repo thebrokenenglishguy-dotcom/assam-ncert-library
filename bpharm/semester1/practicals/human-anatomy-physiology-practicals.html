@@ -58,58 +58,88 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 
 <h3>Compound Microscope</h3>
 <figure class="microscope-figure">
-<svg class="microscope-diagram" viewBox="0 0 920 900" role="img" aria-labelledby="microscopeTitle microscopeDesc" xmlns="http://www.w3.org/2000/svg">
-<title id="microscopeTitle">Compound Microscope — labelled two-dimensional diagram</title>
-<desc id="microscopeDesc">A simple black-line side-view drawing of a compound microscope with labels for its main parts.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#b42318" stroke-width="1.5"/></marker></defs>
-<rect x="8" y="8" width="904" height="884" rx="18" fill="#fff" stroke="#d5dfeb" stroke-width="3"/>
-<text x="460" y="55" text-anchor="middle" font-size="32" font-weight="700" fill="#173b72">COMPOUND MICROSCOPE</text>
-<!-- microscope body -->
-<g stroke="#202b38" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="#f8fafc">
-<path d="M350 150 Q350 130 370 130 H425 Q445 130 445 150 V300 H350 Z"/>
-<path d="M365 130 V85 Q365 65 385 65 H410 Q430 65 430 85 V130"/>
-<path d="M355 65 H440 V48 H355 Z"/>
-<path d="M350 300 L470 300 L500 350 L445 405 L345 405 Z"/>
-<path d="M330 390 Q260 410 235 495 Q205 600 260 735 L330 760 Q295 670 300 560 Q305 450 385 410 Z"/>
-<path d="M265 720 L265 800 H590 Q620 800 620 830 V850 H205 V815 Q205 780 240 760 Z"/>
-<path d="M450 345 Q500 355 530 385 L510 420 Q470 410 445 405 Z"/>
-<path d="M490 420 L555 420 L555 450 L490 450 Z"/>
-<path d="M475 450 L590 450 L590 470 L475 470 Z"/>
-<path d="M320 520 H650 V575 H320 Z"/>
-<path d="M365 575 V690 H405 V575 Z"/>
-<path d="M560 575 V690 H600 V575 Z"/>
-<path d="M460 575 Q455 610 470 630 H550 Q565 610 560 575 Z"/>
-<path d="M470 630 H550 V670 H470 Z"/>
-<path d="M445 670 Q510 700 575 670 L575 695 Q510 725 445 695 Z"/>
-<path d="M470 740 Q510 710 550 740 L565 770 H455 Z"/>
+<svg class="microscope-diagram" viewBox="0 0 1200 900" role="img" aria-labelledby="microscopeTitle microscopeDesc" xmlns="http://www.w3.org/2000/svg">
+<title id="microscopeTitle">Compound microscope with labelled parts</title>
+<desc id="microscopeDesc">Complete side-view, two-dimensional educational diagram of a compound microscope with clearly labelled parts.</desc>
+<defs>
+ <style>
+ .body{fill:#f8fafc;stroke:#263445;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}
+ .detail{fill:#e8eef5;stroke:#263445;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+ .label{font:700 21px Arial,sans-serif;fill:#173b72}
+ .lead{stroke:#b42318;stroke-width:3;fill:none}
+ .dot{fill:#b42318}
+ </style>
+</defs>
+<rect x="8" y="8" width="1184" height="884" rx="18" fill="#fff" stroke="#d7e0ea" stroke-width="3"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#173b72">COMPOUND MICROSCOPE</text>
+<!-- complete microscope: ocular and body tube -->
+<g>
+ <path class="body" d="M520 130 L605 130 L640 330 L550 350 Z"/>
+ <path class="body" d="M505 95 L620 95 L620 130 L505 130 Z"/>
+ <path class="detail" d="M510 72 L615 72 L615 95 L510 95 Z"/>
+ <!-- arm -->
+ <path class="body" d="M565 330 C465 315 400 390 390 505 C380 620 420 710 475 775 L405 755 C340 690 315 590 325 480 C338 350 420 275 535 285 Z"/>
+ <!-- base -->
+ <path class="body" d="M405 755 L350 795 Q325 815 325 845 L325 855 L850 855 L850 835 Q850 795 805 795 L475 795 Z"/>
+ <!-- revolving nosepiece -->
+ <path class="detail" d="M590 320 Q650 290 720 335 L700 385 Q635 365 575 390 Z"/>
+ <!-- objective lenses -->
+ <path class="body" d="M600 380 L625 490 Q630 510 610 515 L585 505 L565 395 Z"/>
+ <path class="body" d="M655 375 L690 485 Q695 505 675 515 L650 510 L620 390 Z"/>
+ <path class="body" d="M705 365 L765 455 Q780 475 760 490 L738 505 L675 380 Z"/>
+ <path d="M590 482 L620 490" stroke="#b42318" stroke-width="9"/>
+ <path d="M645 478 L680 488" stroke="#d6a400" stroke-width="9"/>
+ <path d="M710 460 L750 475" stroke="#16845b" stroke-width="9"/>
+ <!-- stage and slide -->
+ <path class="body" d="M420 520 L810 520 L810 545 L420 545 Z"/>
+ <path class="body" d="M405 545 L825 545 L825 610 L405 610 Z"/>
+ <path d="M445 516 L465 490 L485 516 M745 516 L765 490 L785 516" fill="none" stroke="#263445" stroke-width="8" stroke-linejoin="round"/>
+ <!-- stage support -->
+ <path class="body" d="M470 610 L470 735 L515 735 L515 610 M715 610 L715 735 L760 735 L760 610"/>
+ <!-- condenser and diaphragm -->
+ <path class="detail" d="M555 610 Q540 650 560 685 L670 685 Q690 650 675 610 Z"/>
+ <path class="body" d="M565 685 L665 685 L665 725 L565 725 Z"/>
+ <path class="detail" d="M550 730 Q615 765 680 730 L680 755 Q615 790 550 755 Z"/>
+ <!-- mirror -->
+ <path class="body" d="M570 770 Q615 735 660 770 L690 820 Q615 865 540 820 Z"/>
+ <path d="M570 775 Q615 745 660 775" fill="none" stroke="#263445" stroke-width="7"/>
+ <!-- adjustment screws -->
+ <circle class="detail" cx="390" cy="405" r="48"/>
+ <circle cx="390" cy="405" r="13" fill="#fff" stroke="#263445" stroke-width="8"/>
+ <circle class="detail" cx="390" cy="510" r="29"/>
+ <circle cx="390" cy="510" r="9" fill="#fff" stroke="#263445" stroke-width="7"/>
 </g>
-<!-- adjustment knobs -->
-<g stroke="#202b38" stroke-width="7" fill="#e2e8f0"><circle cx="295" cy="440" r="42"/><circle cx="292" cy="535" r="25"/><circle cx="295" cy="440" r="12" fill="#fff"/><circle cx="292" cy="535" r="8" fill="#fff"/></g>
-<!-- nosepiece and objectives -->
-<g stroke="#202b38" stroke-width="7" stroke-linejoin="round">
-<path d="M465 355 Q535 330 590 370 L570 405 Q510 385 470 405 Z" fill="#dbeafe"/>
-<path d="M485 405 L510 485 Q515 505 495 510 L475 505 L455 420 Z" fill="#fff"/>
-<path d="M525 400 L560 485 Q570 505 550 515 L530 515 L500 420 Z" fill="#fff"/>
-<path d="M565 395 L620 465 Q635 485 615 500 L595 510 L540 415 Z" fill="#fff"/>
-<path d="M477 475 L510 485" stroke="#b42318"/><path d="M525 475 L560 485" stroke="#d6a400"/><path d="M580 465 L615 475" stroke="#16845b"/>
+<!-- left callouts -->
+<g>
+ <text class="label" x="45" y="255">Coarse adjustment screw</text>
+ <path class="lead" d="M300 262 L350 385"/><circle class="dot" cx="350" cy="385" r="5"/>
+ <text class="label" x="45" y="390">Fine adjustment screw</text>
+ <path class="lead" d="M300 397 L365 500"/><circle class="dot" cx="365" cy="500" r="5"/>
+ <text class="label" x="45" y="575">Arm (handle)</text>
+ <path class="lead" d="M230 582 L365 625"/><circle class="dot" cx="365" cy="625" r="5"/>
+ <text class="label" x="45" y="825">Base</text>
+ <path class="lead" d="M115 818 L330 830"/><circle class="dot" cx="330" cy="830" r="5"/>
 </g>
-<!-- stage slide, clips, mirror -->
-<g stroke="#202b38" stroke-width="7" stroke-linejoin="round" fill="#e2e8f0">
-<rect x="320" y="515" width="330" height="18" rx="4" fill="#fff"/>
-<path d="M365 510 L380 490 L395 510 M575 510 L590 490 L605 510" fill="none"/>
-<path d="M465 745 Q510 705 555 745 L575 780 Q510 820 445 780 Z" fill="#f8fafc"/>
-<path d="M470 750 Q510 720 550 750" fill="none"/>
+<!-- right callouts -->
+<g>
+ <text class="label" x="875" y="105">Eyepiece (ocular lens)</text>
+ <path class="lead" d="M860 112 L615 83"/><circle class="dot" cx="615" cy="83" r="5"/>
+ <text class="label" x="875" y="220">Body tube</text>
+ <path class="lead" d="M860 226 L620 235"/><circle class="dot" cx="620" cy="235" r="5"/>
+ <text class="label" x="875" y="325">Revolving nosepiece</text>
+ <path class="lead" d="M860 332 L690 340"/><circle class="dot" cx="690" cy="340" r="5"/>
+ <text class="label" x="875" y="430">Objective lenses</text>
+ <path class="lead" d="M860 437 L755 450"/><circle class="dot" cx="755" cy="450" r="5"/>
+ <text class="label" x="875" y="535">Stage and clips</text>
+ <path class="lead" d="M860 542 L815 555"/><circle class="dot" cx="815" cy="555" r="5"/>
+ <text class="label" x="875" y="635">Condenser</text>
+ <path class="lead" d="M860 642 L675 655"/><circle class="dot" cx="675" cy="655" r="5"/>
+ <text class="label" x="875" y="700">Diaphragm</text>
+ <path class="lead" d="M860 707 L670 705"/><circle class="dot" cx="670" cy="705" r="5"/>
+ <text class="label" x="875" y="795">Mirror</text>
+ <path class="lead" d="M860 802 L680 805"/><circle class="dot" cx="680" cy="805" r="5"/>
 </g>
-<!-- label connectors and labels -->
-<g font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#173b72" stroke="#b42318" stroke-width="2.5" marker-end="url(#arrow)">
-<path d="M440 95 L675 95"/><path d="M445 230 L675 205"/><path d="M560 375 L675 315"/><path d="M610 455 L675 420"/><path d="M650 520 L675 525"/><path d="M590 620 L675 625"/><path d="M545 755 L675 735"/>
-<path d="M255 440 L55 365"/><path d="M265 535 L55 490"/><path d="M270 650 L55 620"/><path d="M260 785 L55 805"/>
-</g>
-<g font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#173b72">
-<text x="690" y="102">Eyepiece</text><text x="690" y="212">Body tube</text><text x="690" y="322">Revolving nosepiece</text><text x="690" y="427">Objective lenses</text><text x="690" y="532">Stage and clips</text><text x="690" y="632">Condenser / diaphragm</text><text x="690" y="742">Mirror</text>
-<text x="45" y="355">Coarse screw</text><text x="45" y="480">Fine screw</text><text x="45" y="610">Arm / pillar</text><text x="45" y="795">Base</text>
-</g>
-<text x="460" y="875" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#64748b">Simplified 2D study diagram — not drawn to scale</text>
+<text x="600" y="880" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#64748b">Simplified side-view diagram for practical-record drawing · Not to scale</text>
 </svg>
 <figcaption class="meta">Labelled two-dimensional diagram of a compound microscope. Students can use it as a drawing reference.</figcaption>
 </figure>
