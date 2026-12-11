@@ -36,6 +36,19 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .tissue-card p{font-size:13px;color:#64748b;margin:8px 0 0}
 .subnote{font-size:13px;color:#64748b;background:#f8fafc;border-left:3px solid #94a3b8;padding:9px 12px;border-radius:6px}
 
+
+.experiment-card{padding:12px 18px}
+.experiment-details>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:12px 8px}
+.experiment-details>summary::-webkit-details-marker{display:none}
+.experiment-details>summary::before{content:"＋";font-size:20px;font-weight:700;color:#17603b;grid-column:1;grid-row:1 / span 2}
+.experiment-details[open]>summary::before{content:"−"}
+.experiment-number{background:#eaf5ed;color:#17603b;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;white-space:nowrap;grid-column:2;grid-row:1}
+.experiment-name{font-size:19px;font-weight:700;color:#14532d;grid-column:2;grid-row:2}
+.expand-hint{font-size:13px;color:#64748b;grid-column:3;grid-row:1 / span 2;text-align:right}
+.experiment-content{border-top:1px solid #e2e8f0;padding:16px 8px 8px}
+.experiment-details>summary:hover .experiment-name{text-decoration:underline}
+@media(max-width:600px){.experiment-details>summary{grid-template-columns:auto 1fr}.expand-hint{grid-column:2;grid-row:3;text-align:left}}
+
 </style>
 </head>
 <body>
@@ -51,9 +64,10 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <p>This section contains typed and organised versions of the practical records for Human Anatomy and Physiology. The handwritten notebook pages are used as the source. The notes are rewritten in clear English while retaining the scientific terms and the practical details.</p>
 </section>
 
-<article class="panel" id="experiment-1">
-<span class="tag">Experiment 01</span>
-<h2 style="margin-top:10px">Study of Compound Microscope</h2>
+<article class="panel experiment-card" id="experiment-1">
+<details class="experiment-details">
+<summary><span class="experiment-number">Experiment 01</span><span class="experiment-name">Study of Compound Microscope</span><span class="expand-hint">Click to view experiment</span></summary>
+<div class="experiment-content">
 <p class="meta">B.Pharm · First Semester · Human Anatomy and Physiology</p>
 
 <h3>Compound Microscope</h3>
@@ -247,11 +261,14 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </ol>
 
 <p class="meta">Source: handwritten practical notebook, Experiment 1, pages 2–5. The wording has been edited for clarity; the listed content follows the supplied pages.</p>
+</div>
+</details>
 </article>
 
-<article class="panel" id="experiment-2">
-<span class="tag">Experiment 02</span>
-<h2 style="margin-top:10px">Microscopic Study of Epithelial and Connective Tissue</h2>
+<article class="panel experiment-card" id="experiment-2">
+<details class="experiment-details">
+<summary><span class="experiment-number">Experiment 02</span><span class="experiment-name">Microscopic Study of Epithelial and Connective Tissue</span><span class="expand-hint">Click to view experiment</span></summary>
+<div class="experiment-content">
 <p class="meta">B.Pharm · First Semester · Human Anatomy and Physiology · Notebook pages 6–11</p>
 <h3>Aim</h3><p class="aim">To study the microscopic structure of epithelial and connective tissue.</p>
 <h3>Theory</h3>
@@ -310,6 +327,8 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <h3>Result</h3><p class="aim">The human epithelial and connective tissues were studied.</p>
 <p class="subnote"><strong>Notebook page references:</strong> Page 6 — title, aim, epithelial tissue and classification; page 7 — simple epithelial tissue; page 8 — stratified epithelium and introduction/classification of connective tissue; page 9 — loose and dense connective tissue; page 10 — cartilage, bone and liquid connective tissue; page 11 — result. The separate tissue-sketch sheet supplied with the photographs has no visible page number, so it is identified as an unnumbered diagram sheet.</p>
 <p class="meta">Source: handwritten practical notebook, Experiment 2, pages 6–11, plus the accompanying unnumbered diagram sheet. Wording has been edited for clarity while retaining the notebook's points.</p>
+</div>
+</details>
 </article>
 
 </main>
