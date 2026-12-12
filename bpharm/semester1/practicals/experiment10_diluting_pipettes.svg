@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">
+<title id="t">RBC and WBC Thoma diluting pipettes</title><desc id="d">Side-by-side schematic drawings of red-cell and white-cell diluting pipettes with mouthpiece, suction tube, mixing bulb, bead, graduations and capillary stem.</desc>
+<rect width="1000" height="620" fill="#fff"/>
+<text x="500" y="48" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#14532d">Thoma Diluting Pipettes</text>
+<text x="265" y="100" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1d4ed8">RBC pipette</text>
+<text x="735" y="100" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1d4ed8">WBC pipette</text>
+<g fill="#f8fafc" stroke="#334155" stroke-width="5" stroke-linejoin="round">
+<path d="M220 150 L220 185 Q180 205 180 250 L180 395 Q180 420 205 430 L205 535 Q205 555 225 555 L245 555 Q265 555 265 535 L265 430 Q290 420 290 395 L290 250 Q290 205 250 185 L250 150 Z"/>
+<path d="M690 150 L690 185 Q650 205 650 250 L650 395 Q650 420 675 430 L675 535 Q675 555 695 555 L715 555 Q735 555 735 535 L735 430 Q760 420 760 395 L760 250 Q760 205 720 185 L720 150 Z"/>
+</g>
+<g stroke="#64748b" stroke-width="3"><line x1="235" y1="120" x2="235" y2="150"/><line x1="705" y1="120" x2="705" y2="150"/></g>
+<g fill="#ef4444" stroke="#991b1b" stroke-width="2"><circle cx="235" cy="300" r="13"/></g>
+<g fill="#e2e8f0" stroke="#64748b" stroke-width="2"><circle cx="705" cy="300" r="13"/></g>
+<g stroke="#334155" stroke-width="3"><line x1="205" y1="445" x2="265" y2="445"/><line x1="205" y1="475" x2="265" y2="475"/><line x1="205" y1="515" x2="265" y2="515"/><line x1="675" y1="445" x2="735" y2="445"/><line x1="675" y1="475" x2="735" y2="475"/><line x1="675" y1="515" x2="735" y2="515"/></g>
+<g font-family="Arial" font-size="18" fill="#0f172a"><text x="275" y="450">0.5</text><text x="275" y="480">1</text><text x="275" y="520">101</text><text x="745" y="450">0.5</text><text x="745" y="480">1</text><text x="745" y="520">11</text></g>
+<g stroke="#14532d" stroke-width="2.5" fill="none"><path d="M235 286 L340 225"/><path d="M235 395 L340 395"/><path d="M705 286 L810 225"/><path d="M705 395 L810 395"/><path d="M235 540 L340 555"/><path d="M705 540 L810 555"/></g>
+<g font-family="Arial" font-size="18" font-weight="700" fill="#14532d"><text x="350" y="220">Mixing bulb</text><text x="350" y="245">(with bead)</text><text x="350" y="390">Graduation marks</text><text x="350" y="555">Capillary stem</text><text x="820" y="220">Mixing bulb</text><text x="820" y="245">(with bead)</text><text x="820" y="390">Graduation marks</text><text x="820" y="555">Capillary stem</text></g>
+<g font-family="Arial" font-size="18" fill="#334155"><text x="500" y="140" text-anchor="middle">Suction / mouthpiece tube</text><text x="500" y="165" text-anchor="middle">connects to the upper stem</text></g>
+<path d="M235 150 L235 118 M705 150 L705 118" stroke="#334155" stroke-width="4"/>
+<text x="500" y="600" text-anchor="middle" font-family="Arial" font-size="16" fill="#64748b">Schematic illustration; graduation labels shown for identification.</text>
+</svg>
