@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+<title id="title">Stethoscope with labelled parts</title>
+<desc id="desc">A medical stethoscope showing ear tips, binaural tubes, tubing, stem and diaphragm chest piece.</desc>
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset=".45" stop-color="#94a3b8"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+ <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+</defs>
+<rect width="900" height="620" rx="26" fill="#f8fbf9"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M310 120 C310 215 355 270 450 270 C545 270 590 215 590 120" stroke="url(#metal)" stroke-width="28"/>
+ <path d="M310 120 C310 215 355 270 450 270 C545 270 590 215 590 120" stroke="#64748b" stroke-width="3"/>
+ <path d="M310 120 L310 78 M590 120 L590 78" stroke="url(#metal)" stroke-width="24"/>
+ <path d="M310 78 L310 55 M590 78 L590 55" stroke="#0f172a" stroke-width="34"/>
+ <path d="M450 270 C450 355 430 370 370 410 C290 463 260 510 315 540 C375 575 500 555 560 500" stroke="url(#rubber)" stroke-width="32"/>
+ <path d="M560 500 C585 480 590 455 590 430" stroke="url(#rubber)" stroke-width="32"/>
+ <path d="M450 270 L450 340" stroke="url(#metal)" stroke-width="24"/>
+ <circle cx="590" cy="430" r="56" fill="url(#metal)" stroke="#475569" stroke-width="10"/>
+ <circle cx="590" cy="430" r="37" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
+ <circle cx="590" cy="430" r="8" fill="#64748b"/>
+</g>
+<g fill="#14532d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">
+ <text x="40" y="65">Ear tips</text><path d="M155 58 L275 58 L300 70" fill="none" stroke="#15803d" stroke-width="3"/>
+ <text x="670" y="105">Binaural tubes</text><path d="M655 112 L615 112 L585 145" fill="none" stroke="#15803d" stroke-width="3"/>
+ <text x="40" y="340">Tubing</text><path d="M135 332 L230 332 L300 455" fill="none" stroke="#15803d" stroke-width="3"/>
+ <text x="665" y="365">Stem</text><path d="M650 372 L500 372 L455 338" fill="none" stroke="#15803d" stroke-width="3"/>
+ <text x="665" y="470">Diaphragm</text><path d="M650 462 L625 450" fill="none" stroke="#15803d" stroke-width="3"/>
+ <text x="665" y="500"> (chest piece)</text>
+</g>
+</svg>
