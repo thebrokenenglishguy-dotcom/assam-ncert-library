@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Bleeding time observation at 30-second intervals</title>
+<desc id="desc">Schematic filter-paper spots recorded at 0, 30, 60, 90, 120, 150, 180 and 210 seconds. Blood spots become smaller and are absent from 150 seconds onward, indicating the recorded bleeding time of 150 seconds.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffef9"/><stop offset="1" stop-color="#f5f1e7"/></linearGradient>
+ <radialGradient id="blood"><stop offset="0" stop-color="#7f1d1d"/><stop offset=".72" stop-color="#a83232"/><stop offset="1" stop-color="#c76b65"/></radialGradient>
+</defs>
+<rect width="1200" height="700" rx="28" fill="#f5f8f6"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#174b35">Bleeding Time – Observation Record</text>
+<text x="600" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#526579">Schematic filter-paper spots at 30-second intervals</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g transform="translate(145 210)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/><path d="M-20 -8 C-28 -35 9 -47 26 -23 C43 1 14 29 -7 22 C-22 17 -24 5 -20 -8Z" fill="url(#blood)"/><text y="105" font-size="24" font-weight="700" fill="#243b32">0 sec</text></g>
+ <g transform="translate(448 210)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/><path d="M-15 -7 C-19 -26 9 -34 21 -17 C31 0 12 19 -3 15 C-14 12 -18 3 -15 -7Z" fill="url(#blood)"/><text y="105" font-size="24" font-weight="700" fill="#243b32">30 sec</text></g>
+ <g transform="translate(751 210)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/><path d="M-10 -5 C-14 -19 8 -24 16 -12 C24 1 9 13 -2 10 C-10 8 -12 1 -10 -5Z" fill="url(#blood)"/><text y="105" font-size="24" font-weight="700" fill="#243b32">60 sec</text></g>
+ <g transform="translate(1054 210)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/><path d="M-7 -4 C-9 -13 6 -17 11 -8 C16 1 7 9 0 7 C-6 5 -8 1 -7 -4Z" fill="url(#blood)"/><text y="105" font-size="24" font-weight="700" fill="#243b32">90 sec</text></g>
+ <g transform="translate(300 475)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/><path d="M-5 -3 C-7 -9 4 -12 8 -6 C11 1 5 6 0 5 C-4 4 -6 0 -5 -3Z" fill="url(#blood)"/><text y="105" font-size="24" font-weight="700" fill="#243b32">120 sec</text></g>
+ <g transform="translate(600 475)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#2f855a" stroke-width="5"/><text y="8" font-size="25" font-weight="700" fill="#2f855a">No spot</text><text y="105" font-size="24" font-weight="700" fill="#243b32">150 sec</text></g>
+ <g transform="translate(900 475)"><rect x="-72" y="-78" width="144" height="144" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/><text y="8" font-size="25" fill="#2f855a">No spot</text><text y="105" font-size="24" font-weight="700" fill="#243b32">180 sec</text></g>
+</g>
+<rect x="1025" y="397" width="145" height="156" rx="18" fill="url(#paper)" stroke="#c9d6ce" stroke-width="3"/>
+<text x="1097" y="466" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#2f855a">No spot</text>
+<text x="1097" y="580" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#243b32">210 sec</text>
+<rect x="340" y="620" width="520" height="54" rx="14" fill="#e6f4eb" stroke="#2f855a" stroke-width="2"/>
+<text x="600" y="655" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#17603b">Recorded bleeding time: 150 seconds (2 min 30 sec)</text>
+</svg>
