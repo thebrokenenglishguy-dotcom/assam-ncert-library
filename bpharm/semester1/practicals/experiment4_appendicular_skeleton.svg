@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1740" viewBox="0 0 1600 1740" role="img" aria-labelledby="title desc">
+<title id="title">Appendicular Skeleton: labelled bone diagrams</title>
+<desc id="desc">Vector study diagrams of the scapula, humerus, radius and ulna, femur, and tibia in anterior and posterior views.</desc>
+<defs>
+ <linearGradient id="bone" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8dfa0"/><stop offset=".48" stop-color="#d8a64e"/><stop offset="1" stop-color="#f6d88e"/></linearGradient>
+ <style>
+ .panel{fill:#fff;stroke:#1e5b91;stroke-width:3}.head{fill:#124a7e}.ht{font:700 29px Arial,sans-serif;fill:white}.lab{font:22px Arial,sans-serif;fill:#152235}.small{font:18px Arial,sans-serif;fill:#334155}.line{stroke:#26384b;stroke-width:2.5;fill:none}.dot{fill:#1e293b}.bone{fill:url(#bone);stroke:#94672d;stroke-width:3;stroke-linejoin:round}
+ </style>
+</defs>
+<rect width="1600" height="1740" fill="#f7fafc"/>
+<rect x="35" y="25" width="1530" height="72" rx="18" fill="#103f70"/>
+<text x="800" y="72" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="white">APPENDICULAR SKELETON — IMPORTANT BONES</text>
+<!-- scapula -->
+<rect class="panel" x="30" y="125" width="745" height="480" rx="18"/><rect class="head" x="30" y="125" width="745" height="58" rx="18"/>
+<text class="ht" x="402" y="164" text-anchor="middle">1. SCAPULA (SHOULDER BLADE)</text>
+<path class="bone" d="M300 245 Q340 205 390 231 L450 222 Q492 230 500 267 L560 285 Q575 305 548 321 L510 335 Q490 390 468 444 Q445 500 390 552 Q365 567 348 540 L300 455 Q265 390 250 330 Q235 285 270 263 Z"/>
+<path class="bone" d="M285 254 Q315 211 365 220 Q395 226 412 250 Q380 268 350 265 L305 281 Z"/>
+<path class="bone" d="M478 247 Q526 230 548 260 Q563 283 540 300 L495 310 Q472 289 478 247 Z"/>
+<ellipse cx="260" cy="325" rx="22" ry="35" fill="#d7e7f3" stroke="#94672d" stroke-width="3"/>
+<path class="line" d="M280 245 L180 215 L95 215"/><circle class="dot" cx="280" cy="245" r="5"/><text class="lab" x="80" y="207">Acromion</text>
+<path class="line" d="M340 245 L250 195 L175 195"/><circle class="dot" cx="340" cy="245" r="5"/><text class="lab" x="80" y="190">Coracoid process</text>
+<path class="line" d="M260 325 L170 350 L85 350"/><circle class="dot" cx="260" cy="325" r="5"/><text class="lab" x="65" y="380">Glenoid cavity</text>
+<path class="line" d="M460 335 L575 365 L660 365"/><circle class="dot" cx="460" cy="335" r="5"/><text class="lab" x="585" y="355">Scapular spine</text>
+<path class="line" d="M390 540 L490 560 L610 560"/><circle class="dot" cx="390" cy="540" r="5"/><text class="lab" x="620" y="568">Inferior angle</text>
+<text class="small" x="402" y="590" text-anchor="middle">Flat, triangular bone of the shoulder girdle</text>
+<!-- humerus -->
+<rect class="panel" x="825" y="125" width="745" height="480" rx="18"/><rect class="head" x="825" y="125" width="745" height="58" rx="18"/>
+<text class="ht" x="1197" y="164" text-anchor="middle">2. HUMERUS (UPPER ARM BONE)</text>
+<path class="bone" d="M1175 220 Q1135 195 1110 222 Q1085 250 1115 282 Q1135 300 1155 286 L1170 315 Q1185 355 1180 405 L1170 485 Q1160 520 1135 540 Q1120 558 1145 572 Q1168 584 1190 563 L1210 563 Q1232 585 1250 565 Q1270 548 1245 525 Q1228 500 1228 475 L1218 405 Q1210 345 1235 295 Q1265 265 1238 230 Q1210 198 1175 220 Z"/>
+<path class="line" d="M1120 240 L1000 215 L920 215"/><circle class="dot" cx="1120" cy="240" r="5"/><text class="lab" x="900" y="207">Head</text>
+<path class="line" d="M1235 252 L1335 220 L1460 220"/><circle class="dot" cx="1235" cy="252" r="5"/><text class="lab" x="1345" y="210">Greater tubercle</text>
+<path class="line" d="M1185 405 L1300 405 L1390 405"/><circle class="dot" cx="1185" cy="405" r="5"/><text class="lab" x="1310" y="397">Shaft</text>
+<path class="line" d="M1140 545 L1025 560 L920 560"/><circle class="dot" cx="1140" cy="545" r="5"/><text class="lab" x="900" y="552">Capitulum</text>
+<path class="line" d="M1248 548 L1345 565 L1460 565"/><circle class="dot" cx="1248" cy="548" r="5"/><text class="lab" x="1350" y="555">Trochlea</text>
+<!-- radius and ulna -->
+<rect class="panel" x="30" y="635" width="745" height="485" rx="18"/><rect class="head" x="30" y="635" width="745" height="58" rx="18"/>
+<text class="ht" x="402" y="674" text-anchor="middle">3. RADIUS AND ULNA (FOREARM BONES)</text>
+<path class="bone" d="M260 735 Q235 720 220 745 Q210 765 230 785 L245 820 L250 990 Q250 1035 230 1060 Q225 1080 250 1090 Q275 1095 285 1075 L275 1035 L280 820 L295 780 Q305 745 280 735 Z"/>
+<path class="bone" d="M490 730 Q460 715 450 740 L455 785 Q465 815 465 850 L465 1010 Q455 1050 445 1070 Q445 1090 470 1095 L495 1080 L500 1035 L500 850 Q500 810 520 785 L530 745 Q520 720 490 730 Z"/>
+<path class="line" d="M225 750 L130 725 L65 725"/><circle class="dot" cx="225" cy="750" r="5"/><text class="lab" x="60" y="716">Head of radius</text>
+<path class="line" d="M270 900 L160 900 L80 900"/><circle class="dot" cx="270" cy="900" r="5"/><text class="lab" x="70" y="890">Radius shaft</text>
+<path class="line" d="M480 745 L585 725 L700 725"/><circle class="dot" cx="480" cy="745" r="5"/><text class="lab" x="590" y="716">Olecranon</text>
+<path class="line" d="M490 910 L590 910 L700 910"/><circle class="dot" cx="490" cy="910" r="5"/><text class="lab" x="600" y="900">Ulna shaft</text>
+<text class="small" x="270" y="1110" text-anchor="middle">Radius (lateral)</text><text class="small" x="500" y="1110" text-anchor="middle">Ulna (medial)</text>
+<!-- femur -->
+<rect class="panel" x="825" y="635" width="745" height="485" rx="18"/><rect class="head" x="825" y="635" width="745" height="58" rx="18"/>
+<text class="ht" x="1197" y="674" text-anchor="middle">4. FEMUR (THIGH BONE)</text>
+<path class="bone" d="M1120 735 Q1080 705 1060 730 Q1040 760 1075 785 Q1100 800 1125 780 L1160 810 Q1175 850 1165 900 L1145 1005 Q1130 1040 1105 1060 Q1090 1085 1120 1095 Q1145 1100 1160 1080 L1190 1080 Q1210 1105 1240 1090 Q1265 1070 1235 1040 Q1215 1010 1220 980 L1235 880 Q1245 830 1275 790 Q1305 760 1275 735 Q1245 710 1215 740 L1180 770 Z"/>
+<path class="line" d="M1070 750 L970 725 L900 725"/><circle class="dot" cx="1070" cy="750" r="5"/><text class="lab" x="885" y="716">Head</text>
+<path class="line" d="M1250 775 L1360 740 L1480 740"/><circle class="dot" cx="1250" cy="775" r="5"/><text class="lab" x="1370" y="730">Greater trochanter</text>
+<path class="line" d="M1185 900 L1300 900 L1400 900"/><circle class="dot" cx="1185" cy="900" r="5"/><text class="lab" x="1310" y="892">Shaft</text>
+<path class="line" d="M1120 1070 L1000 1090 L900 1090"/><circle class="dot" cx="1120" cy="1070" r="5"/><text class="lab" x="885" y="1082">Lateral condyle</text>
+<path class="line" d="M1235 1070 L1340 1090 L1480 1090"/><circle class="dot" cx="1235" cy="1070" r="5"/><text class="lab" x="1350" y="1082">Medial condyle</text>
+<!-- tibia anterior -->
+<rect class="panel" x="30" y="1150" width="745" height="550" rx="18"/><rect class="head" x="30" y="1150" width="745" height="58" rx="18"/>
+<text class="ht" x="402" y="1189" text-anchor="middle">5. TIBIA — ANTERIOR VIEW</text>
+<path class="bone" d="M325 1260 Q280 1235 250 1260 L235 1300 Q245 1325 275 1330 L300 1320 L350 1320 L375 1330 Q410 1325 420 1300 L400 1260 Q365 1235 325 1260 Z M300 1320 Q315 1370 310 1440 L300 1570 Q290 1610 270 1640 Q260 1665 290 1675 L320 1665 L340 1635 L360 1665 Q390 1680 410 1655 Q420 1635 400 1600 L390 1560 L380 1440 Q375 1370 390 1320 Z"/>
+<path class="line" d="M255 1280 L160 1250 L70 1250"/><circle class="dot" cx="255" cy="1280" r="5"/><text class="lab" x="65" y="1242">Lateral condyle</text>
+<path class="line" d="M400 1280 L505 1250 L650 1250"/><circle class="dot" cx="400" cy="1280" r="5"/><text class="lab" x="515" y="1242">Medial condyle</text>
+<path class="line" d="M350 1410 L465 1410 L575 1410"/><circle class="dot" cx="350" cy="1410" r="5"/><text class="lab" x="485" y="1402">Tibial tuberosity</text>
+<path class="line" d="M300 1645 L180 1665 L75 1665"/><circle class="dot" cx="300" cy="1645" r="5"/><text class="lab" x="65" y="1658">Medial malleolus</text>
+<!-- tibia posterior -->
+<rect class="panel" x="825" y="1150" width="745" height="550" rx="18"/><rect class="head" x="825" y="1150" width="745" height="58" rx="18"/>
+<text class="ht" x="1197" y="1189" text-anchor="middle">6. TIBIA — POSTERIOR VIEW</text>
+<path class="bone" d="M1190 1260 Q1145 1235 1115 1260 L1100 1300 Q1110 1325 1140 1330 L1170 1320 L1220 1320 L1245 1330 Q1280 1325 1290 1300 L1270 1260 Q1235 1235 1190 1260 Z M1170 1320 Q1185 1370 1180 1440 L1170 1570 Q1160 1610 1140 1640 Q1130 1665 1160 1675 L1190 1665 L1210 1635 L1230 1665 Q1260 1680 1280 1655 Q1290 1635 1270 1600 L1260 1560 L1250 1440 Q1245 1370 1260 1320 Z"/>
+<path class="line" d="M1130 1280 L1030 1250 L930 1250"/><circle class="dot" cx="1130" cy="1280" r="5"/><text class="lab" x="915" y="1242">Medial condyle</text>
+<path class="line" d="M1265 1280 L1360 1250 L1490 1250"/><circle class="dot" cx="1265" cy="1280" r="5"/><text class="lab" x="1370" y="1242">Lateral condyle</text>
+<path class="line" d="M1230 1420 L1340 1420 L1470 1420"/><circle class="dot" cx="1230" cy="1420" r="5"/><text class="lab" x="1350" y="1412">Soleal line</text>
+<path class="line" d="M1160 1645 L1050 1665 L930 1665"/><circle class="dot" cx="1160" cy="1645" r="5"/><text class="lab" x="915" y="1658">Medial malleolus</text>
+</svg>
