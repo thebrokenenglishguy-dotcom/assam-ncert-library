@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Mercury sphygmomanometer with labelled parts</title>
+<desc id="desc">Educational diagram showing a mercury column manometer, pressure cuff, inflation bulb and connecting rubber tubes.</desc>
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#173f32">MERCURY SPHYGMOMANOMETER</text>
+<text x="600" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#52645d">Instrument used to measure arterial blood pressure</text>
+<!-- manometer body -->
+<rect x="110" y="150" width="290" height="500" rx="22" fill="#edf3f1" stroke="#315c50" stroke-width="5"/>
+<rect x="220" y="185" width="76" height="390" rx="15" fill="#ffffff" stroke="#315c50" stroke-width="4"/>
+<rect x="238" y="360" width="40" height="205" fill="#b9c6c4"/>
+<path d="M238 360 Q258 348 278 360 L278 565 L238 565 Z" fill="#9aa7a5"/>
+<g stroke="#315c50" stroke-width="2">
+<path d="M300 220h22 M300 260h22 M300 300h22 M300 340h22 M300 380h22 M300 420h22 M300 460h22 M300 500h22 M300 540h22"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#315c50">
+<text x="330" y="225">200</text><text x="330" y="265">180</text><text x="330" y="305">160</text><text x="330" y="345">140</text><text x="330" y="385">120</text><text x="330" y="425">100</text><text x="330" y="465">80</text><text x="330" y="505">60</text><text x="330" y="545">40</text>
+</g>
+<text x="255" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#173f32">Mercury column</text>
+<text x="255" y="635" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#52645d">Graduated scale (mmHg)</text>
+<!-- cuff -->
+<rect x="650" y="205" width="360" height="125" rx="28" fill="#dce8f3" stroke="#315c78" stroke-width="5"/>
+<rect x="680" y="232" width="300" height="70" rx="16" fill="#b9cde0" stroke="#315c78" stroke-width="2"/>
+<text x="830" y="275" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#24465f">ARM CUFF</text>
+<!-- bulb -->
+<path d="M820 480 C790 480 770 505 770 540 C770 585 800 610 830 610 C860 610 890 585 890 540 C890 505 870 480 840 480 Z" fill="#e5e7eb" stroke="#46515a" stroke-width="5"/>
+<path d="M830 480 L830 455 L860 455" fill="none" stroke="#46515a" stroke-width="7" stroke-linecap="round"/>
+<text x="830" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#173f32">Inflation bulb</text>
+<!-- tubing -->
+<path d="M400 575 C500 575 510 430 620 430 C680 430 690 390 720 330" fill="none" stroke="#596a70" stroke-width="10" stroke-linecap="round"/>
+<path d="M400 590 C520 690 700 690 790 605" fill="none" stroke="#596a70" stroke-width="9" stroke-linecap="round"/>
+<!-- valve -->
+<rect x="690" y="414" width="70" height="38" rx="10" fill="#f2c879" stroke="#8a6227" stroke-width="3"/>
+<text x="725" y="438" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#604313">VALVE</text>
+<!-- labels with leaders -->
+<g font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#173f32" stroke="#173f32" stroke-width="2">
+<path d="M110 255 H55 V215" fill="none"/><text x="55" y="190" stroke="none" text-anchor="start">Manometer</text>
+<path d="M1010 260 H1090 V220" fill="none"/><text x="1090" y="195" stroke="none" text-anchor="end">Cuff</text>
+<path d="M890 540 H1050 V500" fill="none"/><text x="1090" y="475" stroke="none" text-anchor="end">Inflation bulb</text>
+</g>
+<text x="600" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#52645d">The cuff pressure is read from the mercury scale in millimetres of mercury (mmHg).</text>
+</svg>
