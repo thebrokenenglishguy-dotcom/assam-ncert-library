@@ -17,6 +17,19 @@ main{max-width:940px;margin:auto;padding:24px 16px 56px}
 h2{margin:0 0 12px;color:#173b72;font-size:22px}
 .meta{color:#64748b;font-size:14px}
 .empty{background:#eef4ff;border-left:4px solid #2d72c8;padding:14px 16px;border-radius:8px}
+.experiment-card{padding:12px 18px}
+.experiment-details>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:12px 8px}
+.experiment-details>summary::-webkit-details-marker{display:none}
+.experiment-details>summary::before{content:"＋";font-size:20px;font-weight:700;color:#214e8a;grid-column:1;grid-row:1 / span 2}
+.experiment-details[open]>summary::before{content:"−"}
+.experiment-number{background:#eaf1ff;color:#214e8a;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;white-space:nowrap;grid-column:2;grid-row:1}
+.experiment-name{font-size:18px;font-weight:700;color:#173b72;grid-column:2;grid-row:2}
+.expand-hint{font-size:13px;color:#64748b;grid-column:3;grid-row:1 / span 2;text-align:right}
+.experiment-content{border-top:1px solid #e2e8f0;padding:16px 8px 8px}
+.experiment-content h3{color:#234f88;margin:22px 0 8px;font-size:18px}
+.experiment-content li{margin:6px 0}
+.aim{background:#eef4ff;border-left:4px solid #2d72c8;padding:12px 15px;border-radius:8px}
+@media(max-width:600px){.panel{padding:17px}.experiment-details>summary{grid-template-columns:auto 1fr}.expand-hint{grid-column:2;grid-row:3;text-align:left}}
 footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </style>
 </head>
@@ -33,10 +46,47 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <p>This is the separate practical area for <strong>BP103P — Healthcare Psychology and Communication Skills</strong>. Experiments will be added here individually as their notebook pages or images are provided.</p>
 <p class="meta">Subject: BP103P · B.Pharm First Semester</p>
 </section>
-<section class="panel">
-<h2>Experiments</h2>
-<div class="empty"><strong>No experiments have been added yet.</strong><br>Upload or share the experiment pages when ready. Each experiment will appear here as its own clearly numbered, expandable record.</div>
-</section>
+
+<section class="panel"><h2>Experiments</h2><p class="meta">Four experiments transcribed and organised from the supplied practical notebook pages. Original page references are retained.</p></section>
+<article class="panel experiment-card"><details class="experiment-details">
+<summary><span class="experiment-number">Experiment 1</span><span class="experiment-name">Role Play and Simulations: Counselling a Patient with Chronic Illness</span><span class="expand-hint">Open experiment</span></summary>
+<div class="experiment-content">
+<p class="aim"><strong>Aim:</strong> To develop effective counselling and communication skills while interacting with a patient suffering from a chronic illness.</p>
+<h3>Objectives</h3><ul><li>To establish a close relationship with the patient.</li><li>To listen actively and understand the patient's concerns.</li><li>To provide emotional support and encouragement.</li><li>To explain the importance of treatments and lifestyle changes.</li><li>To involve the patient in decision-making.</li></ul>
+<h3>Role-play participants</h3><ol><li>Healthcare professional.</li><li>Patient with chronic illness.</li><li>Observer.</li></ol>
+<h3>Procedure</h3><ol><li>Greet the patient and introduce yourself.</li><li>Provide a comfortable and private environment.</li><li>Ask open-ended questions about the patient's illness-related concerns.</li><li>Listen attentively without interrupting.</li><li>Acknowledge the patient's feelings and difficulties.</li><li>Explain the condition and treatment in simple language.</li><li>Discuss healthy lifestyle practices and treatment adherence.</li><li>Encourage the patient to ask questions.</li><li>Summarise the discussion and provide reassurance.</li><li>End the interaction appropriately.</li></ol>
+<h3>Conclusion</h3><p>Effective counselling helps the patient understand their illness, cope with emotional difficulties and participate actively in their treatment.</p><p class="meta">Source: supplied practical notebook, pages 1–2.</p>
+</div></details></article>
+<article class="panel experiment-card"><details class="experiment-details">
+<summary><span class="experiment-number">Experiment 2</span><span class="experiment-name">Breaking Bad News in a Clinical Setting</span><span class="expand-hint">Open experiment</span></summary>
+<div class="experiment-content">
+<p class="aim"><strong>Aim:</strong> To learn how to communicate difficult or distressing medical information to a patient or their family in a sensitive and professional manner.</p>
+<h3>Objectives</h3><ul><li>To communicate difficult information honestly.</li><li>To demonstrate empathy and compassion.</li><li>To maintain privacy and dignity.</li><li>To allow the patient time to understand and respond.</li><li>To provide appropriate support and information.</li></ul>
+<h3>Procedure: SPIKES approach</h3><ol><li><strong>S – Setting:</strong> Choose a quiet and private place.</li><li><strong>P – Perception:</strong> Find out what the patient already knows about their condition.</li><li><strong>I – Invitation:</strong> Ask how much information the patient would like to receive.</li><li><strong>K – Knowledge:</strong> Give information gradually using simple language. Avoid unnecessary medical terminology.</li><li><strong>E – Empathy:</strong> Recognise and respond to the patient's emotions. Allow pauses and do not rush the conversation.</li><li><strong>S – Strategy and Summary:</strong> Explain the next steps, available support and treatment options. Check the patient's understanding.</li></ol>
+<h3>Conclusion</h3><p>Breaking bad news requires honesty, empathy, patience and sensitivity. Good communication can reduce difficulties and help patients understand and cope with difficult information.</p><p class="meta">Source: supplied practical notebook, pages 3–4.</p>
+</div></details></article>
+<article class="panel experiment-card"><details class="experiment-details">
+<summary><span class="experiment-number">Experiment 3</span><span class="experiment-name">Empathetic Listening in Crisis Responses</span><span class="expand-hint">Open experiment</span></summary>
+<div class="experiment-content">
+<p class="aim"><strong>Aim:</strong> To develop empathetic listening skills when communicating with a person experiencing emotional distress or crisis.</p>
+<h3>Objectives</h3><ul><li>To listen without judgement.</li><li>To understand the person's feelings and concerns.</li><li>To communicate with acceptance and empathy.</li><li>To provide emotional support.</li><li>To recognise when additional professional help may be needed.</li></ul>
+<h3>Procedure</h3><ol><li>Ensure a safe and appropriate environment.</li><li>Introduce yourself and establish rapport.</li><li>Give the person your full attention.</li><li>Allow them to speak without unnecessary interruption.</li><li>Use verbal and non-verbal signs of attentive listening.</li><li>Reflect and acknowledge their feelings.</li><li>Ask open-ended questions.</li><li>Avoid criticism, blame or dismissive statements.</li><li>Encourage appropriate support from trusted people or professionals.</li><li>If there is immediate danger, take appropriate steps to obtain emergency or professional support.</li></ol>
+<h3>Conclusion</h3><p>Empathetic listening helps a person feel heard, respected and supported. It is an important communication skill for healthcare professionals, particularly when dealing with patients experiencing emotional distress.</p><p class="meta">Source: supplied practical notebook, pages 5–6.</p>
+</div></details></article>
+<article class="panel experiment-card"><details class="experiment-details">
+<summary><span class="experiment-number">Experiment 4</span><span class="experiment-name">Case Study Discussion: Mental Health Cases in Primary Care</span><span class="expand-hint">Open experiment</span></summary>
+<div class="experiment-content">
+<p class="aim"><strong>Aim:</strong> To develop skills in identifying psychological problems in primary care and applying effective healthcare communication techniques while interacting with patients.</p>
+<h3>Objectives</h3><ul><li>Identify common psychological and emotional concerns in primary care.</li><li>Establish rapport with a patient.</li><li>Demonstrate active listening and empathy.</li><li>Identify verbal and non-verbal indicators of psychological distress.</li><li>Use appropriate questioning techniques.</li><li>Maintain confidentiality and professional boundaries.</li><li>Recognise when further assessment or referral is required.</li></ul>
+<h3>Case study</h3><p>A 25-year-old patient visits a primary care clinic complaining of frequent headaches, tiredness, poor sleep and difficulty concentrating. Physical examination does not reveal an obvious cause. During the consultation, the patient appears worried and says that they have been under considerable stress recently.</p>
+<h3>Psychological considerations</h3><p>The patient's symptoms may be associated with:</p><ul><li>Stress.</li><li>Anxiety.</li><li>Low mood.</li><li>Sleep disturbance.</li><li>Difficulties in social or occupational functioning.</li></ul>
+<h3>Communication procedure: Preparation</h3><ul><li>Ensure privacy.</li><li>Introduce yourself.</li><li>Explain your role.</li><li>Create a comfortable environment.</li></ul>
+<h3>Establish rapport</h3><p>Use:</p><ul><li>Friendly tone.</li><li>Appropriate eye contact.</li><li>Open posture.</li><li>Respectful language.</li><li>Non-judgemental attitude.</li></ul>
+<p><strong>Example:</strong> “I would like to understand what you've been experiencing. Please tell me in your own words what has been troubling you.”</p>
+<h3>Active listening</h3><p>The healthcare professional should:</p><ul><li>Allow the patient to speak.</li><li>Avoid unnecessary interruption.</li><li>Pay attention to verbal and non-verbal communication.</li><li>Clarify unclear statements.</li><li>Summarise important information.</li></ul>
+<h3>Appropriate questioning</h3><p><strong>Open-ended questions:</strong></p><ul><li>How have you been feeling recently?</li><li>Can you tell me more about what has been happening?</li></ul><p><strong>Specific questions:</strong></p><ul><li>How has your sleep been?</li><li>Has this affected your studies, work or relationships?</li></ul><p><strong>Clarifying question:</strong></p><ul><li>When you say you feel stressed, what do you mean by that?</li></ul>
+<h3>Conclusion</h3><p>Effective healthcare communication helps the professional understand the patient's psychological and physical concerns. Empathy, active listening, appropriate questioning and confidentiality are essential for developing a therapeutic professional relationship.</p><p class="meta">Source: supplied practical notebook, pages 7–10.</p>
+</div></details></article>
 </main>
 <footer>Makers of Tomorrow · B.Pharm Practical Records</footer>
 </body>
