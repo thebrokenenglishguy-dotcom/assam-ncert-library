@@ -6,6 +6,20 @@
 <meta name="description" content="B.Pharm Semester I General Pharmacy syllabus-based notes, definitions, pharmaceutical calculations, dosage forms, and unit-wise questions and answers.">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#172033;line-height:1.68}header{background:linear-gradient(135deg,#173b72,#2d72c8);color:#fff;padding:34px 18px;text-align:center}header p{margin:6px auto;max-width:850px}h1{font-size:clamp(25px,4vw,38px);margin:0}main{max-width:960px;margin:auto;padding:24px 16px 55px}.back{display:inline-block;color:#214e8a;text-decoration:none;font-weight:bold;margin-bottom:16px}.panel{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px;margin:14px 0;box-shadow:0 3px 12px rgba(20,40,80,.04)}h2{color:#173b72;margin-top:0;border-bottom:2px solid #e8eef8;padding-bottom:8px}h3{color:#234f88;margin-bottom:5px}.unit{scroll-margin-top:12px}.unit-tag{display:inline-block;background:#eaf1ff;color:#214e8a;border-radius:7px;padding:4px 9px;font-weight:bold;font-size:14px}.q{padding:13px 0;border-bottom:1px solid #edf0f5}.q:last-child{border-bottom:0}.q h3{font-size:17px;margin:0 0 5px}.answer{margin:0}.note{background:#fff8df;border-left:4px solid #d8a72c;padding:12px 14px;border-radius:5px}.small{color:#5d687a;font-size:14px}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border:1px solid #dce3ee;text-align:left;padding:9px;vertical-align:top}th{background:#eef4ff}code{background:#eef1f5;padding:2px 4px;border-radius:4px}footer{text-align:center;color:#6d7686;padding:0 16px 25px;font-size:14px}nav a{display:inline-block;margin:4px 6px 4px 0;padding:7px 10px;border-radius:7px;background:#eef4ff;color:#214e8a;text-decoration:none;font-size:14px}
+
+/* Unit accordion layout */
+.unit-accordion,.unit.unit-accordion{padding:0;overflow:hidden;border:1px solid #dce5f0;border-radius:18px;background:#fff;box-shadow:0 3px 14px rgba(20,40,80,.035)}
+.unit-accordion>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:14px;padding:22px 26px;min-height:112px}
+.unit-accordion>summary::-webkit-details-marker{display:none}
+.unit-accordion>summary::marker{content:""}
+.unit-accordion>summary:before{content:"+";font-size:27px;line-height:1;color:#087443;text-align:center;font-weight:400}
+.unit-accordion[open]>summary:before{content:"−";font-weight:600}
+.unit-accordion .unit-heading{min-width:0}
+.unit-accordion .unit-tag{display:block;background:#e9f5ed;color:#087443;border-radius:30px;padding:9px 16px;font-size:16px;font-weight:700;margin:0 0 10px}
+.unit-accordion h2{font-size:24px;color:#075c3a;margin:0;border:0;padding:0}
+.unit-accordion .unit-prompt{color:#64748b;font-size:16px;white-space:nowrap}
+.unit-accordion .unit-content{padding:22px 26px 26px;border-top:1px solid #dce5f0}
+@media(max-width:650px){.unit-accordion>summary{grid-template-columns:25px minmax(0,1fr);gap:10px;padding:17px 14px}.unit-accordion .unit-prompt{grid-column:2;white-space:normal;font-size:13px}.unit-accordion h2{font-size:19px}.unit-accordion .unit-tag{font-size:14px}.unit-accordion .unit-content{padding:16px}}
 </style></head>
 <body>
 <header><p>BP102T · B.Pharm Semester I</p><h1>General Pharmacy</h1><p>Syllabus-based study notes, important definitions and unit-wise questions with answers</p></header>
@@ -23,7 +37,7 @@
 <nav><a href="#unit1">Unit I</a><a href="#unit2">Unit II</a><a href="#unit3">Unit III</a><a href="#unit4">Unit IV</a><a href="#unit5">Unit V</a></nav>
 </section>
 
-<section class="panel unit" id="unit1"><span class="unit-tag">UNIT I · 9 HOURS</span><h2>Introduction to the Profession of Pharmacy</h2>
+<details class="panel unit unit-accordion" id="unit1"><summary><span class="unit-heading"><span class="unit-tag">UNIT I · 9 HOURS</span><h2>Introduction to the Profession of Pharmacy</h2></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-content">
 <h3>Topics in this unit</h3><p>History and development of pharmacy in India; pharmacy education, industries and organizations; roles of pharmacists; pharmacopoeias; and prescription writing and handling.</p>
 <div class="q"><h3>Q1. What is pharmacy?</h3><p class="answer">Pharmacy is the health science concerned with the preparation, quality, storage, supply and proper use of medicines. It connects pharmaceutical science with patient care.</p></div>
 <div class="q"><h3>Q2. Give a brief account of the development of pharmacy in India.</h3><p class="answer">Traditional systems such as Ayurveda used medicinal substances for a long time. Modern pharmacy developed with the growth of organized drug manufacturing, formal pharmacy education, drug standards and professional regulation. Pharmacy education and pharmaceutical industries expanded after independence. The Pharmacy Act, 1948 provided for regulation of the profession and registration of pharmacists. The Drugs and Cosmetics Act, 1940 and its rules regulate important aspects of drugs and cosmetics in India.</p></div>
@@ -55,9 +69,9 @@
 <div class="q"><h3>Q28. How did pharmaceutical industries and pharmacy organizations contribute to the development of the profession in India?</h3><p class="answer">Pharmaceutical industries expanded the manufacture of medicines, formulation development, quality control, quality assurance and employment opportunities for pharmacists. Pharmacy education institutions trained the workforce. Professional and regulatory organizations helped develop education standards, registration, ethical practice, drug regulation and quality standards. For example, PCI is concerned with pharmacy education and professional registration under the Pharmacy Act; IPC develops and publishes Indian Pharmacopoeia standards; CDSCO carries out central regulatory functions under drug laws; and IPA supports professional development and pharmacy practice. These organizations have different roles and should not be treated as interchangeable.</p></div>
 
 
-</section>
+</div></details>
 
-<section class="panel unit" id="unit2"><span class="unit-tag">UNIT II · 9 HOURS</span><h2>Introduction to Pharmaceutical Calculations and Dosage Forms</h2>
+<details class="panel unit unit-accordion" id="unit2"><summary><span class="unit-heading"><span class="unit-tag">UNIT II · 9 HOURS</span><h2>Introduction to Pharmaceutical Calculations and Dosage Forms</h2></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-content">
 <h3>Topics in this unit</h3><p>Metric weights and measures; alligation; proof spirit; isotonic and dilute solutions; ratio and percentage strength; scientific notation; posology; routes and dosage forms; active pharmaceutical ingredients and excipients.</p>
 <div class="q"><h3>Q1. What is the metric system?</h3><p class="answer">The metric system is a decimal system of measurement. Common units include kilogram (kg), gram (g), milligram (mg), litre (L) and millilitre (mL). For example, 1 g = 1,000 mg and 1 L = 1,000 mL.</p></div>
 <div class="q"><h3>Q2. What is alligation?</h3><p class="answer">Alligation is a calculation method used to find the proportions in which ingredients of different strengths or concentrations must be mixed to obtain a desired strength. The units and basis of the strengths must be the same before applying the method.</p></div>
@@ -79,9 +93,9 @@
 <div class="q"><h3>Q18. List common routes of administration.</h3><p class="answer">Oral, sublingual, buccal, topical, transdermal, inhalational, rectal, vaginal, ophthalmic, otic, nasal and parenteral routes such as intravenous, intramuscular and subcutaneous administration.</p></div>
 <div class="q"><h3>Q19. Differentiate between an active pharmaceutical ingredient and an excipient.</h3><p class="answer">An <strong>active pharmaceutical ingredient (API)</strong> is the substance responsible for the intended pharmacological action. An <strong>excipient</strong> is an ingredient added to help manufacture, stabilize, preserve, deliver or improve the acceptability of a preparation. Excipients are selected for their intended function and safety.</p></div>
 <div class="q"><h3>Q20. What are the ideal characteristics of an excipient?</h3><p class="answer">An excipient should be suitable for its intended use, compatible with the API and other ingredients, sufficiently stable, of appropriate quality, and safe at the intended exposure. It should support the required performance of the dosage form.</p></div>
-</section>
+</div></details>
 
-<section class="panel unit" id="unit3"><span class="unit-tag">UNIT III · 9 HOURS</span><h2>Solid Dosage Forms</h2>
+<details class="panel unit unit-accordion" id="unit3"><summary><span class="unit-heading"><span class="unit-tag">UNIT III · 9 HOURS</span><h2>Solid Dosage Forms</h2></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-content">
 <h3>Topics in this unit</h3><p>Powders and their types; tablets and pills; capsules and capsule sizes; advantages, disadvantages, excipients and general methods of preparation.</p>
 <div class="q"><h3>Q1. What are powders in pharmacy?</h3><p class="answer">Pharmaceutical powders are dry, finely divided mixtures of one or more substances intended for internal or external use. They may be supplied as bulk powders or divided into individual doses.</p></div>
 <div class="q"><h3>Q2. Classify pharmaceutical powders.</h3><p class="answer">Powders may be classified as bulk powders and divided powders; powders for internal or external use; and special types such as dusting powders, effervescent powders, efflorescent powders, hygroscopic powders and eutectic mixtures.</p></div>
@@ -103,9 +117,9 @@
 <div class="q"><h3>Q18. What are capsule sizes?</h3><p class="answer">Capsule sizes are standardized by numbers. For common hard capsules, size 000 is among the largest and size 5 among the smallest. The actual fill mass depends on capsule volume, material density and formulation; size alone does not determine the dose.</p></div>
 <div class="q"><h3>Q19. State advantages and disadvantages of capsules.</h3><p class="answer"><strong>Advantages:</strong> can mask unpleasant taste, are convenient, provide unit doses and may be easier to swallow than some tablets. <strong>Disadvantages:</strong> shells can be sensitive to unsuitable humidity; some fills and ingredients are incompatible; capsules may cost more to manufacture; and certain capsules must not be opened or altered.</p></div>
 <div class="q"><h3>Q20. Name common capsule excipients.</h3><p class="answer">Depending on the product, the fill may contain diluents, lubricants, glidants, wetting agents, stabilizers or other functional excipients. Shells may contain gelatin or another polymer, water, colourants and approved opacifiers. Only compatible, suitable-grade ingredients should be used.</p></div>
-</section>
+</div></details>
 
-<section class="panel unit" id="unit4"><span class="unit-tag">UNIT IV · 9 HOURS</span><h2>Monophasic and Biphasic Liquids</h2>
+<details class="panel unit unit-accordion" id="unit4"><summary><span class="unit-heading"><span class="unit-tag">UNIT IV · 9 HOURS</span><h2>Monophasic and Biphasic Liquids</h2></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-content">
 <h3>Topics in this unit</h3><p>Preparations for internal use; aromatic waters, syrups, elixirs and linctuses; preparations for external use and body cavities; official preparations; suspensions and emulsions.</p>
 <div class="q"><h3>Q1. What is a liquid dosage form?</h3><p class="answer">A liquid dosage form is a pharmaceutical preparation in which the medicine is dissolved, dispersed or emulsified in a liquid vehicle. Liquids can be useful for patients who have difficulty swallowing solid dosage forms.</p></div>
 <div class="q"><h3>Q2. Differentiate between monophasic and biphasic liquids.</h3><p class="answer">A <strong>monophasic</strong> liquid is a single, uniform phase, such as a true solution. A <strong>biphasic</strong> liquid contains two phases, such as solid particles dispersed in a liquid (suspension) or droplets of one liquid dispersed in another (emulsion).</p></div>
@@ -130,9 +144,9 @@
 <div class="q"><h3>Q21. How can the type of emulsion be identified?</h3><p class="answer">Common teaching tests include dilution, dye solubility and electrical conductivity. An O/W emulsion can generally be diluted with water and often conducts electricity better; a W/O emulsion is more readily diluted with oil. A water-soluble dye colours the continuous phase. Interpret tests together and follow the prescribed laboratory method.</p></div>
 <div class="q"><h3>Q22. Describe the general preparation of an emulsion.</h3><p class="answer">Select compatible oil, water and emulsifier; use an appropriate emulsification method; combine phases under suitable mixing conditions; add heat-sensitive or volatile ingredients at the correct stage; adjust to final quantity; and evaluate appearance, droplet distribution and physical stability. The specific method depends on the formula.</p></div>
 <div class="q"><h3>Q23. Differentiate between a suspension and an emulsion.</h3><p class="answer">A suspension disperses solid particles in a liquid. An emulsion disperses droplets of one liquid in another immiscible liquid. Both are biphasic systems and require attention to physical stability, but their formulation needs are different.</p></div>
-</section>
+</div></details>
 
-<section class="panel unit" id="unit5"><span class="unit-tag">UNIT V · 9 HOURS</span><h2>Semisolid Dosage Forms</h2>
+<details class="panel unit unit-accordion" id="unit5"><summary><span class="unit-heading"><span class="unit-tag">UNIT V · 9 HOURS</span><h2>Semisolid Dosage Forms</h2></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-content">
 <h3>Topics in this unit</h3><p>Definitions and classification; advantages and disadvantages; ointment bases and excipients; preparation of ointments, pastes, creams and gels; suppositories and pessaries; ideal bases, displacement value and preparation methods.</p>
 <div class="q"><h3>Q1. What are semisolid dosage forms?</h3><p class="answer">Semisolid dosage forms are preparations with a consistency between liquids and solids. They are commonly applied to the skin or certain mucosal surfaces. Examples include ointments, creams, pastes and gels.</p></div>
 <div class="q"><h3>Q2. Classify semisolid dosage forms.</h3><p class="answer">Common classes include ointments, creams, pastes and gels. The choice depends on the intended site, drug properties, desired release, skin condition and product requirements.</p></div>
@@ -154,7 +168,7 @@
 <div class="q"><h3>Q18. What is displacement value?</h3><p class="answer">Displacement value is a formulation calculation used in suppository preparation to estimate how much base is displaced by a given mass of drug. It helps calculate the amount of base required to fill a mould while accounting for the volume occupied by the drug. The exact convention and formula must match the method taught in the course.</p></div>
 <div class="q"><h3>Q19. Describe the general methods of suppository preparation.</h3><p class="answer">Common methods include hand rolling, compression and fusion/moulding. In fusion, the base is melted under suitable conditions, the drug is incorporated uniformly, the mixture is poured into calibrated moulds, allowed to set, removed and checked. Heat-sensitive ingredients require appropriate handling.</p></div>
 <div class="q"><h3>Q20. What is the difference between an ointment, cream, paste and gel?</h3><p class="answer">Ointments are semisolid preparations based on an appropriate ointment base and are often greasy. Creams are semisolid emulsions. Pastes contain a high proportion of dispersed solids and are generally stiff. Gels use a network-forming agent to hold a liquid phase.</p></div>
-</section>
+</div></details>
 
 <section class="panel"><h2>Quick Revision: Important Distinctions</h2>
 <table><thead><tr><th>Terms</th><th>Main difference</th></tr></thead><tbody>
