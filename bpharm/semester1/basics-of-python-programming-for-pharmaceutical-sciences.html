@@ -12,7 +12,21 @@ main{max-width:920px;margin:auto;padding:26px 16px 55px}.back{display:inline-blo
 h2{margin-top:0;color:#173b72}h3{margin-bottom:6px}.code{display:inline-block;background:#eef4ff;color:#214e8a;padding:5px 10px;border-radius:7px;font-weight:bold}
 .unit{border:1px solid #dfe5ef;background:#fff;border-radius:12px;margin:14px 0;overflow:hidden}.unit summary{cursor:pointer;background:#eef4ff;color:#173b72;font-weight:700;padding:15px 17px}.unit-body{padding:16px}.qa{padding:12px 0;border-bottom:1px solid #edf0f5}.qa:last-child{border-bottom:0}.question{font-weight:700;margin-bottom:5px}.answer{margin:0}.note{background:#fff8e6;border-left:4px solid #e8b64b;padding:12px 14px;border-radius:7px}.example{background:#f7f9fc;border:1px solid #e3e8f0;border-radius:9px;padding:12px;margin:10px 0;overflow-x:auto}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.5}.small{color:#5d687b;font-size:14px}table{border-collapse:collapse;width:100%;margin:10px 0}th,td{border:1px solid #dfe5ef;text-align:left;padding:9px;vertical-align:top}th{background:#eef4ff}
 footer{text-align:center;color:#6d7686;padding:0 20px 28px;font-size:14px}a{color:#214e8a}
-</style>
+
+/* Unit accordion layout */
+.unit-accordion,.unit.unit-accordion{padding:0;overflow:hidden;border:1px solid #dce5f0;border-radius:18px;background:#fff;box-shadow:0 3px 14px rgba(20,40,80,.035)}
+.unit-accordion>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:14px;padding:22px 26px;min-height:112px}
+.unit-accordion>summary::-webkit-details-marker{display:none}
+.unit-accordion>summary::marker{content:""}
+.unit-accordion>summary:before{content:"+";font-size:27px;line-height:1;color:#087443;text-align:center;font-weight:400}
+.unit-accordion[open]>summary:before{content:"−";font-weight:600}
+.unit-accordion .unit-heading{min-width:0}
+.unit-accordion .unit-tag{display:block;background:#e9f5ed;color:#087443;border-radius:30px;padding:9px 16px;font-size:16px;font-weight:700;margin:0 0 10px}
+.unit-accordion h2{font-size:24px;color:#075c3a;margin:0;border:0;padding:0}
+.unit-accordion .unit-prompt{color:#64748b;font-size:16px;white-space:nowrap}
+.unit-accordion .unit-content{padding:22px 26px 26px;border-top:1px solid #dce5f0}
+@media(max-width:650px){.unit-accordion>summary{grid-template-columns:25px minmax(0,1fr);gap:10px;padding:17px 14px}.unit-accordion .unit-prompt{grid-column:2;white-space:normal;font-size:13px}.unit-accordion h2{font-size:19px}.unit-accordion .unit-tag{font-size:14px}.unit-accordion .unit-content{padding:16px}}
+.unit-accordion .unit-title{display:block;font-size:24px;font-weight:700;color:#075c3a}@media(max-width:650px){.unit-accordion .unit-title{font-size:19px}}</style>
 </head>
 <body>
 <header><p>BP101T · B.Pharm Semester I · Theory</p><h1>Basics of Python Programming for Pharmaceutical Sciences</h1><p>Syllabus-based notes, examples and question answers</p></header>
@@ -31,7 +45,7 @@ footer{text-align:center;color:#6d7686;padding:0 20px 28px;font-size:14px}a{colo
 <p class="note"><strong>Important:</strong> Dosage examples on this page are programming exercises only. Real medicine doses must be verified against the prescription, approved references and a qualified healthcare professional. Do not use these sample programs to make treatment decisions.</p>
 </section>
 
-<details class="unit" open><summary>UNIT I — Introduction to Python Programming</summary><div class="unit-body">
+<details class="unit unit-accordion"><summary><span class="unit-heading"><span class="unit-tag">UNIT I</span><span class="unit-title">Introduction to Python Programming</span></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-body">
 <p class="note"><strong>Unit duration:</strong> 6 hours. These notes combine the Unit I syllabus you shared with the topics and examples in your 27-page PDF. The language is kept simple. The examples are for learning Python, not for making clinical decisions.</p>
 
 <h3>1. What is Python?</h3>
@@ -378,7 +392,7 @@ print(x[::-1])
 </ol>
 </div></details>
 
-<details class="unit"><summary>UNIT II — Control Structures and Functions</summary><div class="unit-body">
+<details class="unit unit-accordion"><summary><span class="unit-heading"><span class="unit-tag">UNIT II</span><span class="unit-title">Control Structures and Functions</span></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-body">
 <div class="qa"><div class="question">Q1. What is a conditional statement?</div><p class="answer">A conditional statement chooses which code to execute based on whether a condition is true or false. Python uses <code>if</code>, <code>elif</code> and <code>else</code>. Indentation is required to show which statements belong to each block.</p><div class="example"><pre>stock = 8
 if stock == 0:
     print("Out of stock")
@@ -420,7 +434,7 @@ else:
     print("Enter valid positive values")</pre></div><p class="answer">The program divides the entered amount by the entered strength. It does not decide whether the amount is clinically appropriate or whether a tablet may be divided. Real dosing must be checked by a qualified professional.</p></div>
 </div></details>
 
-<details class="unit"><summary>UNIT III — Data Structures and File Handling</summary><div class="unit-body">
+<details class="unit unit-accordion"><summary><span class="unit-heading"><span class="unit-tag">UNIT III</span><span class="unit-title">Data Structures and File Handling</span></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-body">
 <div class="qa"><div class="question">Q1. What are lists, tuples and dictionaries?</div><p class="answer">A list is an ordered, changeable collection, written with square brackets. A tuple is an ordered, unchangeable collection, written with parentheses. A dictionary stores key-value pairs, written with braces.</p><div class="example"><pre>readings = [4.1, 4.3, 4.2]
 fixed_values = (10, 20, 30)
 sample = {"id": "S01", "pH": 7.0}
@@ -469,7 +483,7 @@ with open("results.csv", "w", newline="", encoding="utf-8") as file:
     writer.writerows(rows)</pre></div><p class="answer">The program opens a CSV file in write mode, writes column headings, then writes each dictionary as a row.</p></div>
 </div></details>
 
-<details class="unit"><summary>UNIT IV — Data Handling with Pandas</summary><div class="unit-body">
+<details class="unit unit-accordion"><summary><span class="unit-heading"><span class="unit-tag">UNIT IV</span><span class="unit-title">Data Handling with Pandas</span></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-body">
 <div class="qa"><div class="question">Q1. What is pandas?</div><p class="answer">Pandas is a Python library used to work with tabular data. It helps read data files, inspect columns, filter rows, handle missing values and calculate summaries. Install it with <code>python -m pip install pandas</code>.</p></div>
 <div class="qa"><div class="question">Q2. What is a Series? What is a DataFrame?</div><p class="answer">A Series is a one-dimensional labelled data structure. A DataFrame is a two-dimensional table with rows and columns. A DataFrame is useful for data such as a list of study samples with dates, measured values and result categories.</p><div class="example"><pre>import pandas as pd
 
@@ -495,7 +509,7 @@ print(summary)</pre></div></div>
 <div class="qa"><div class="question">Q9. What are PK study datasets and ADR reports?</div><p class="answer">PK means pharmacokinetics, the study of how drug concentration changes in the body over time. An ADR is an adverse drug reaction. Educational datasets may be used to practise organising concentration-time observations or summarising adverse-event reports. Such analysis alone does not prove that a medicine caused an event.</p></div>
 </div></details>
 
-<details class="unit"><summary>UNIT V — Data Visualization with Matplotlib</summary><div class="unit-body">
+<details class="unit unit-accordion"><summary><span class="unit-heading"><span class="unit-tag">UNIT V</span><span class="unit-title">Data Visualization with Matplotlib</span></span><span class="unit-prompt">Click to view unit</span></summary><div class="unit-body">
 <div class="qa"><div class="question">Q1. What is Matplotlib?</div><p class="answer">Matplotlib is a Python plotting library used to create graphs. It can display trends, distributions, relationships and differences in datasets. Install it with <code>python -m pip install matplotlib</code>.</p></div>
 <div class="qa"><div class="question">Q2. Explain line plots, histograms, scatter plots and box plots.</div><p class="answer">A line plot shows how values change across an ordered sequence, such as time. A histogram shows the distribution of a numeric variable. A scatter plot shows the relationship between two numeric variables. A box plot summarises a distribution using the median, quartiles and potential outliers.</p></div>
 <div class="qa"><div class="question">Q3. Write a program to make a line plot.</div><div class="example"><pre>import matplotlib.pyplot as plt
