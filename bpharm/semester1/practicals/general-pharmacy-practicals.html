@@ -56,6 +56,24 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .rules-blank-page{min-height:760px;background:#fff;border:1px solid #e5e7eb;border-radius:5px;box-shadow:0 4px 14px rgba(20,40,80,.04)}
 @media(max-width:760px){.rules-record-spread{grid-template-columns:1fr}.rules-page,.rules-blank-page{min-height:760px}.rules-page-foot{position:absolute;margin-top:0}}
 
+
+/* Notebook-style practical record: blank left page and typed ruled right page. */
+.calc-spread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0 28px;align-items:stretch}
+.calc-blank{min-height:760px;background:#fff;border:1px solid #e5e7eb;border-radius:5px;box-shadow:0 4px 14px rgba(20,40,80,.04)}
+.calc-page{position:relative;min-height:760px;padding:58px 30px 54px 62px;border:1px solid #cbd5e1;border-radius:5px;background-color:#fff;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#dbe5f0 32px,#dbe5f0 33px);box-shadow:0 4px 14px rgba(20,40,80,.07);overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#172033}
+.calc-page:before{content:"";position:absolute;top:0;bottom:0;left:47px;width:1px;background:#e7a2a2}
+.calc-head{position:absolute;top:13px;left:18px;right:18px;display:flex;justify-content:space-between;border:1px solid #cbd5e1;border-radius:5px;padding:5px 10px;background:#ffffffdc;font-size:12px;color:#475569}
+.calc-page h3{margin:0 0 14px;font-size:18px;line-height:1.65;color:#172033}
+.calc-page h4{margin:10px 0 4px;font-size:15px;color:#172033}
+.calc-page p{margin:5px 0;line-height:1.7;font-size:14px}
+.calc-page ol,.calc-page ul{padding-left:22px;margin:5px 0}
+.calc-page li{font-size:14px;line-height:1.65;margin:2px 0}
+.calc-equation{margin:7px 0;padding:5px 8px;background:#ffffffc9;border:1px solid #e2e8f0;border-radius:4px;font-family:Georgia,serif;font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+.calc-sketch{margin:8px auto;padding:8px;background:#ffffffd9;border:1px solid #dbe3ee;border-radius:5px;text-align:center;font-family:Georgia,serif;font-size:14px;line-height:1.8;max-width:440px}
+.calc-foot{position:absolute;bottom:14px;left:62px;right:25px;border-top:1px solid #cbd5e1;padding-top:6px;text-align:right;font-size:11px;color:#64748b}
+.calc-note{font-size:12px!important;color:#594719;background:#fff8df;padding:6px 8px;border-left:3px solid #d8a72c}
+@media(max-width:760px){.calc-spread{grid-template-columns:1fr}.calc-blank,.calc-page{min-height:700px}}
+
 </style>
 </head>
 <body>
@@ -115,69 +133,102 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </div>
 </section>
 
+
 <article class="panel experiment-card">
 <details class="experiment-details">
-<summary>
-<span class="experiment-number">Experiment 1</span>
-<span class="experiment-name">Pharmaceutical Calculations</span>
-<span class="expand-hint">Open experiment</span>
-</summary>
+<summary><span class="experiment-number">Experiment 1</span><span class="experiment-name">Pharmaceutical Calculations</span><span class="expand-hint">Open experiment</span></summary>
 <div class="experiment-content">
-<p class="aim"><strong>Aim:</strong> To perform pharmaceutical calculations using the allegation and dilution methods.</p>
-<p class="meta">Source: supplied handwritten practical notebook, pages 3–6.</p>
+<p class="meta">Source: supplied practical notebook, pages 3–6. Each spread below follows the notebook orientation: blank white page on the left and typed ruled page on the right.</p>
 
-<h3>1. Allegation Method</h3>
-<p>The allegation method is used for two types of calculations:</p>
-<div class="part">
-<h4>A. Calculation of the resulting strength of a product made from different concentrations</h4>
-<p>When different quantities of products having different strengths are mixed, the resulting strength is calculated by dividing the total amount of active ingredient by the total quantity of the mixture.</p>
-<div class="formula"><strong>Resulting strength (%)</strong> = [Σ (quantity × concentration)] ÷ Σ quantity</div>
-<p>In symbols:</p>
-<div class="formula">P<sub>result</sub> = (X<sub>1</sub>P<sub>1</sub> + X<sub>2</sub>P<sub>2</sub> + …) ÷ (X<sub>1</sub> + X<sub>2</sub> + …)</div>
+<div class="calc-spread" aria-label="Notebook spread, page 3">
+<div class="calc-blank" aria-label="Blank white left-hand page"></div>
+<section class="calc-page">
+<div class="calc-head"><span>Expt. No. 1</span><span>Page No. 3</span></div>
+<h3>PHARMACEUTICAL CALCULATION</h3>
+<p><strong>Aim:</strong> To perform pharmaceutical calculations using the alligation and dilution methods.</p>
+<h4>1. Alligation Method</h4>
+<p>This method is used for two types of calculations:</p>
+<p><strong>(a) Calculation of the resulting strength of a product (X<sub>n</sub>) of different concentrations (P<sub>c</sub>).</strong></p>
+<div class="calc-equation">X<sub>1</sub>P<sub>1</sub> + X<sub>2</sub>P<sub>2</sub> = (ΣX<sub>n</sub>)P<sub>c</sub></div>
+<div class="calc-equation">Resulting strength, P<sub>c</sub> = Σ(X<sub>n</sub>P<sub>c</sub>) ÷ ΣX<sub>n</sub></div>
+<p><strong>(b) Calculation of the proportion (X<sub>n</sub>)</strong> in which two or more products or compositions of different strengths (P<sub>c</sub>) should be mixed to obtain a product of the required strength.</p>
+<div class="calc-sketch">
+P<sub>c1</sub> &nbsp; ↘ &nbsp;&nbsp;&nbsp; ↗ X<sub>n1</sub><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; P<sub>c</sub><br>
+P<sub>c2</sub> &nbsp; ↗ &nbsp;&nbsp;&nbsp; ↘ X<sub>n2</sub>
 </div>
-<div class="part">
-<h4>B. Calculation of the proportion in which products of different strengths should be mixed</h4>
-<p>This method is used to calculate the proportion (X) in which two or more products or compositions of different strengths (P) should be mixed to obtain a product of the required strength (P<sub>result</sub>).</p>
-<div class="formula">The first method is called the <strong>allegation method</strong>, and the second method is called <strong>allegation alternate</strong> (alligation alternate).</div>
+<p>The first method is called the <strong>alligation method</strong>, and the second method is called <strong>alligation alternate</strong>.</p>
+<div class="calc-foot">Teacher's Signature: __________________</div>
+</section>
 </div>
 
-<h3>Worked problems: Allegation method</h3>
-<div class="part">
-<h4>Problem 1. Calculate the percentage of zinc oxide in an ointment prepared by mixing 20 g of 5% ointment, 10 g of 7% ointment and 30 g of 2% ointment.</h4>
-<table><thead><tr><th>Quantity</th><th>Strength</th><th>Quantity × strength</th></tr></thead><tbody>
-<tr><td>20 g</td><td>5%</td><td>20 × 5 = 100</td></tr>
-<tr><td>10 g</td><td>7%</td><td>10 × 7 = 70</td></tr>
-<tr><td>30 g</td><td>2%</td><td>30 × 2 = 60</td></tr>
-<tr><th>Total = 60 g</th><th></th><th>Total = 230</th></tr>
-</tbody></table>
-<div class="formula">Resulting strength = 230 ÷ 60 = <strong>3.83%</strong></div>
-<p class="note"><strong>Arithmetic clarification:</strong> The handwritten page appears to state the sum of the products as 280 in one line. The individual products (100 + 70 + 60) add up to 230. The correct calculation is therefore 230 ÷ 60 = 3.83%.</p>
+<div class="calc-spread" aria-label="Notebook spread, page 4">
+<div class="calc-blank" aria-label="Blank white left-hand page"></div>
+<section class="calc-page">
+<div class="calc-head"><span>Expt. No. 1</span><span>Page No. 4</span></div>
+<h3>Alligation Method – Problems</h3>
+<p><strong>1. What is the percentage of zinc oxide in an ointment prepared by mixing 20 g of 5% ointment, 10 g of 7% ointment and 30 g of 2% ointment?</strong></p>
+<div class="calc-equation">
+20 × 5 = 100<br>10 × 7 = 70<br>30 × 2 = 60<br>
+ΣX<sub>n</sub> = 60; Σ(X<sub>n</sub>P<sub>c</sub>) = 230
 </div>
-<div class="part">
-<h4>Problem 2. In what proportion should 50% and 90% alcohol be mixed to make 60% alcohol?</h4>
-<p>Using alligation alternate:</p>
-<div class="formula">
-90 − 60 = 30 parts of 50% alcohol<br>
-60 − 50 = 10 parts of 90% alcohol<br>
-Total = 30 + 10 = 40 parts
+<p>Resulting strength = 230 ÷ 60 = <strong>3.83%</strong>.</p>
+<p class="calc-note">The handwritten page appears to show “280” in one total, but the three products add to 230. The final division on the page also uses 230. The arithmetic above follows the individual values.</p>
+<h4>2. In what proportion should 50% and 90% alcohol be mixed so as to make 60% alcohol?</h4>
+<div class="calc-sketch">
+50% &nbsp; ↘ &nbsp; 30 parts<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 60%<br>
+90% &nbsp; ↗ &nbsp; 10 parts
 </div>
-<p><strong>Required proportion:</strong> 30 : 10 = <strong>3 : 1</strong> (50% alcohol : 90% alcohol).</p>
+<p>Total parts = 30 + 10 = 40.</p>
+<p><strong>Proportion = 30 : 10 = 3 : 1</strong> (50% alcohol : 90% alcohol).</p>
+<div class="calc-foot">Teacher's Signature: __________________</div>
+</section>
 </div>
-<div class="part">
-<h4>Problem 3. Calculate the proportion of 15%, 8% and 3% alcohol required to make 6% alcohol.</h4>
-<p>Using alligation alternate, the differences are:</p>
-<div class="formula">
-15 − 6 = 9<br>
-8 − 6 = 2<br>
-6 − 3 = 3
+
+<div class="calc-spread" aria-label="Notebook spread, page 5">
+<div class="calc-blank" aria-label="Blank white left-hand page"></div>
+<section class="calc-page">
+<div class="calc-head"><span>Expt. No. 1</span><span>Page No. 5</span></div>
+<h3>2. Dilution Method</h3>
+<p>Dilute alcohols are made from 95% alcohol, which contains 95 parts by volume of ethyl alcohol and 5 parts by volume of water.</p>
+<p><strong>1. Calculate the amount of 95% alcohol required to prepare 400 mL of 45% alcohol.</strong></p>
+<p><strong>Given:</strong></p>
+<ul><li>Volume required = 400 mL</li><li>Strength required = 45%</li><li>Strength available = 95%</li></ul>
+<p><strong>Formula:</strong></p>
+<div class="calc-equation">Volume of stronger alcohol = (Volume required × % required) ÷ % available</div>
+<div class="calc-equation">= (400 × 45) ÷ 95<br>= 189.47 mL, or approximately 190 mL</div>
+<h4>2. How many grams of sodium chloride are required to prepare 1 litre of 2.5% solution?</h4>
+<p>2.5% means 2.5 g in 100 mL.</p>
+<div class="calc-equation">(2.5 × 1000) ÷ 100 = <strong>25 g</strong></div>
+<h4>3. How many mL of 5% amaranth solution can be made from 25 g of amaranth?</h4>
+<p>5 g in 100 mL produces a 5% solution.</p>
+<div class="calc-equation">(25 × 100) ÷ 5 = <strong>500 mL</strong></div>
+<div class="calc-foot">Teacher's Signature: __________________</div>
+</section>
 </div>
-<p>The notebook combines these parts as follows:</p>
-<ul>
-<li>15% alcohol: 3 parts</li>
-<li>8% alcohol: 3 parts</li>
-<li>3% alcohol: 9 + 2 = 11 parts</li>
-</ul>
-<p><strong>Required proportion:</strong> 3 : 3 : 11 (15% : 8% : 3% alcohol).</p>
+
+<div class="calc-spread" aria-label="Notebook spread, page 6">
+<div class="calc-blank" aria-label="Blank white left-hand page"></div>
+<section class="calc-page">
+<div class="calc-head"><span>Expt. No. 1</span><span>Page No. 6</span></div>
+<h3>Dilution Method – Problem 4</h3>
+<p><strong>4. Calculate the percentage strength of a solution 1:300.</strong></p>
+<p>The ratio strength 1:300 means 1 part in 300 parts. Percentage means parts in 100 parts.</p>
+<div class="calc-equation">
+1 part in 300 parts<br>
+? parts in 100 parts<br><br>
+= 100 ÷ 300<br>
+= <strong>0.33%</strong> (approximately)
+</div>
+<div class="calc-foot">Teacher's Signature: __________________</div>
+</section>
+</div>
+</div>
+</details>
+</article>
+
+p>
 </div>
 
 <h3>2. Dilution Method</h3>
