@@ -90,6 +90,14 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .calc-alligation-example .mix-in-arrow.top{grid-column:2;grid-row:1}.calc-alligation-example .mix-in-arrow.bottom{grid-column:2;grid-row:2}
 .calc-alligation-example .mix-out-arrow.top{grid-column:4;grid-row:1}.calc-alligation-example .mix-out-arrow.bottom{grid-column:4;grid-row:2}
 @media(max-width:480px){.calc-alligation-example{grid-template-columns:1fr 20px 1fr 20px 1fr;padding:8px 3px;font-size:13px}}
+
+.calc-three-way{position:relative;display:grid;grid-template-columns:70px minmax(60px,1fr) minmax(180px,1.6fr);grid-template-rows:repeat(3,48px);align-items:center;justify-items:center;gap:0;max-width:510px;min-height:164px;margin:12px auto;padding:8px 12px;font-size:14px;line-height:1.25;overflow:hidden}
+.calc-three-way .three-way-left{grid-column:1;z-index:1;justify-self:center;background:#fff;padding:2px 5px}
+.calc-three-way .three-way-centre{grid-column:2;grid-row:1 / span 3;z-index:1;align-self:center;justify-self:center;background:#fff;padding:5px 9px;font-weight:600}
+.calc-three-way .three-way-right{grid-column:3;z-index:1;justify-self:start;background:#fff;padding:2px 5px}
+.calc-three-way .row-one{grid-row:1}.calc-three-way .row-two{grid-row:2}.calc-three-way .row-three{grid-row:3}
+.calc-three-way .three-way-lines{position:absolute;inset:8px 10px;width:calc(100% - 20px);height:calc(100% - 16px);z-index:0;pointer-events:none}
+@media(max-width:480px){.calc-three-way{grid-template-columns:48px minmax(40px,.7fr) minmax(130px,1.8fr);font-size:11px;padding:6px 3px}.calc-three-way .three-way-right{padding:2px}}
 </style>
 </head>
 <body>
@@ -215,11 +223,23 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <p><strong>Proportion = 30 : 10 = 3 : 1</strong> (50% alcohol : 90% alcohol).</p>
 
 <h4>3. Calculate the proportion of 15%, 8% and 3% alcohol required to make 6% alcohol.</h4>
-<div class="calc-sketch">
-15% &nbsp; ↘ &nbsp; 3 parts of 15% alcohol<br>
-8% &nbsp; ↘ &nbsp; 3 parts of 8% alcohol<br>
-6% &nbsp; (required strength)<br>
-3% &nbsp; ↗ &nbsp; 9 + 2 = 11 parts of 3% alcohol
+<div class="calc-sketch calc-three-way" role="img" aria-label="Alligation diagram with 15%, 8% and 3% on the left, 6% required strength at the centre, and 3 parts, 3 parts, and 9 plus 2 equals 11 parts on the right">
+  <div class="three-way-left row-one">15%</div>
+  <div class="three-way-left row-two">8%</div>
+  <div class="three-way-left row-three">3%</div>
+  <div class="three-way-centre">6%</div>
+  <div class="three-way-right row-one">3 parts of 15% alcohol</div>
+  <div class="three-way-right row-two">3 parts of 8% alcohol</div>
+  <div class="three-way-right row-three">9 + 2 = 11 parts of 3% alcohol</div>
+  <svg class="three-way-lines" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true">
+    <defs><marker id="alligation-arrowhead" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="currentColor"/></marker></defs>
+    <path d="M78 25 L292 75" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#alligation-arrowhead)"/>
+    <path d="M78 75 L292 75" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#alligation-arrowhead)"/>
+    <path d="M78 125 L292 75" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#alligation-arrowhead)"/>
+    <path d="M308 75 L510 25" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#alligation-arrowhead)"/>
+    <path d="M308 75 L510 75" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#alligation-arrowhead)"/>
+    <path d="M308 75 L510 125" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#alligation-arrowhead)"/>
+  </svg>
 </div>
 <p><strong>Proportion = 3 : 3 : 11</strong> (15% alcohol : 8% alcohol : 3% alcohol).</p>
 <p>Total parts = 3 + 3 + 11 = 17.</p>
