@@ -74,6 +74,15 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .calc-note{font-size:12px!important;color:#594719;background:#fff8df;padding:6px 8px;border-left:3px solid #d8a72c}
 @media(max-width:760px){.calc-spread{grid-template-columns:1fr}.calc-blank,.calc-page{min-height:700px}}
 
+
+.calc-alligation-diagram{display:grid;grid-template-columns:1fr 30px 1fr 30px 1fr;grid-template-rows:42px 42px;align-items:center;justify-items:center;max-width:460px;margin:10px auto;padding:10px 16px;font-size:16px;line-height:1.2}
+.calc-alligation-diagram .alligation-left{grid-column:1;justify-self:center}
+.calc-alligation-diagram .alligation-right{grid-column:5;justify-self:center}
+.calc-alligation-diagram .alligation-centre{grid-column:3;grid-row:1 / span 2;align-self:center;justify-self:center;font-weight:600}
+.calc-alligation-diagram .top{grid-row:1}.calc-alligation-diagram .bottom{grid-row:2}
+.calc-alligation-diagram .top-left{grid-column:2;grid-row:1}.calc-alligation-diagram .top-right{grid-column:4;grid-row:1}
+.calc-alligation-diagram .bottom-left{grid-column:2;grid-row:2}.calc-alligation-diagram .bottom-right{grid-column:4;grid-row:2}
+@media(max-width:480px){.calc-alligation-diagram{grid-template-columns:1fr 22px 1fr 22px 1fr;padding:8px 4px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -155,10 +164,16 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <div class="calc-equation">X<sub>1</sub>P<sub>1</sub> + X<sub>2</sub>P<sub>2</sub> = (ΣX<sub>n</sub>)P<sub>c</sub></div>
 <div class="calc-equation">Resulting strength, P<sub>c</sub> = Σ(X<sub>n</sub>P<sub>n</sub>) ÷ ΣX<sub>n</sub></div>
 <p><strong>(b) Calculation of the proportion (X<sub>n</sub>)</strong> in which two or more products or compositions of different strengths (P<sub>c</sub>) should be mixed to obtain a product of the required strength.</p>
-<div class="calc-sketch">
-P<sub>c1</sub> &nbsp; ↘ &nbsp;&nbsp;&nbsp; ↗ X<sub>n1</sub><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; P<sub>c</sub><br>
-P<sub>c2</sub> &nbsp; ↗ &nbsp;&nbsp;&nbsp; ↘ X<sub>n2</sub>
+<div class="calc-sketch calc-alligation-diagram" role="img" aria-label="Alligation diagram with Pc at the centre, Pc1 and Pc2 on the left, and Xn1 and Xn2 on the right">
+  <div class="alligation-left top">P<sub>c1</sub></div>
+  <div class="alligation-arrow top-left">↘</div>
+  <div class="alligation-centre">P<sub>c</sub></div>
+  <div class="alligation-arrow top-right">↗</div>
+  <div class="alligation-right top">X<sub>n1</sub></div>
+  <div class="alligation-left bottom">P<sub>c2</sub></div>
+  <div class="alligation-arrow bottom-left">↗</div>
+  <div class="alligation-arrow bottom-right">↘</div>
+  <div class="alligation-right bottom">X<sub>n2</sub></div>
 </div>
 <p>The first method is called the <strong>alligation method</strong>, and the second method is called <strong>alligation alternate</strong>.</p>
 <div class="calc-foot">Teacher's Signature: __________________</div>
