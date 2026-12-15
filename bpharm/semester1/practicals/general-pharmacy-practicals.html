@@ -83,6 +83,13 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .calc-alligation-diagram .top-left{grid-column:2;grid-row:1}.calc-alligation-diagram .top-right{grid-column:4;grid-row:1}
 .calc-alligation-diagram .bottom-left{grid-column:2;grid-row:2}.calc-alligation-diagram .bottom-right{grid-column:4;grid-row:2}
 @media(max-width:480px){.calc-alligation-diagram{grid-template-columns:1fr 22px 1fr 22px 1fr;padding:8px 4px;font-size:13px}}
+
+.calc-alligation-example{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;grid-template-rows:42px 42px;align-items:center;justify-items:center;max-width:470px;margin:10px auto;padding:10px 14px;font-size:16px;line-height:1.2}
+.calc-alligation-example .mix-strength{grid-column:1}.calc-alligation-example .mix-target{grid-column:3;grid-row:1 / span 2;align-self:center;font-weight:600}
+.calc-alligation-example .mix-parts{grid-column:5}.calc-alligation-example .top{grid-row:1}.calc-alligation-example .bottom{grid-row:2}
+.calc-alligation-example .mix-in-arrow.top{grid-column:2;grid-row:1}.calc-alligation-example .mix-in-arrow.bottom{grid-column:2;grid-row:2}
+.calc-alligation-example .mix-out-arrow.top{grid-column:4;grid-row:1}.calc-alligation-example .mix-out-arrow.bottom{grid-column:4;grid-row:2}
+@media(max-width:480px){.calc-alligation-example{grid-template-columns:1fr 20px 1fr 20px 1fr;padding:8px 3px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -193,10 +200,16 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <p>Resulting strength = 230 ÷ 60 = <strong>3.83%</strong>.</p>
 
 <h4>2. In what proportion should 50% and 90% alcohol be mixed so as to make 60% alcohol?</h4>
-<div class="calc-sketch">
-50% &nbsp; ↘ &nbsp; 30 parts<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 60%<br>
-90% &nbsp; ↗ &nbsp; 10 parts
+<div class="calc-sketch calc-alligation-example" role="img" aria-label="Alligation diagram: 50% and 90% strengths connect to the required 60% strength in the centre; the corresponding quantities are 30 parts and 10 parts on the right">
+  <div class="mix-strength top">50%</div>
+  <div class="mix-in-arrow top">↘</div>
+  <div class="mix-target">60%</div>
+  <div class="mix-out-arrow top">↗</div>
+  <div class="mix-parts top">30 parts</div>
+  <div class="mix-strength bottom">90%</div>
+  <div class="mix-in-arrow bottom">↗</div>
+  <div class="mix-out-arrow bottom">↘</div>
+  <div class="mix-parts bottom">10 parts</div>
 </div>
 <p>Total parts = 30 + 10 = 40.</p>
 <p><strong>Proportion = 30 : 10 = 3 : 1</strong> (50% alcohol : 90% alcohol).</p>
