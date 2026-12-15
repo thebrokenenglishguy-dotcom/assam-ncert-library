@@ -98,6 +98,11 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .calc-three-way .row-one{grid-row:1}.calc-three-way .row-two{grid-row:2}.calc-three-way .row-three{grid-row:3}
 .calc-three-way .three-way-lines{position:absolute;inset:8px 10px;width:calc(100% - 20px);height:calc(100% - 16px);z-index:0;pointer-events:none}
 @media(max-width:480px){.calc-three-way{grid-template-columns:48px minmax(40px,.7fr) minmax(130px,1.8fr);font-size:11px;padding:6px 3px}.calc-three-way .three-way-right{padding:2px}}
+
+.calc-plain-page{background:#fff;background-image:none;padding:30px 28px 54px 30px}
+.calc-plain-page:before{display:none}
+.calc-plain-page .calc-head{position:static;margin-bottom:20px}
+.calc-plain-page .calc-foot{left:25px}
 </style>
 </head>
 <body>
@@ -325,9 +330,8 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </section>
 </div>
 
-<div class="calc-spread" aria-label="Experiment 2 formula and calculation page">
-<div class="calc-blank" aria-label="Blank white left-hand page"></div>
-<section class="calc-page">
+<div class="calc-spread" aria-label="Experiment 2 formula and calculation on the plain white notebook page">
+<section class="calc-page calc-plain-page">
 <div class="calc-head"><span>Expt. No. 2</span><span>Formula &amp; Calculation</span></div>
 <h3>FORMULA</h3>
 <table><thead><tr><th>Sl. No.</th><th>Ingredients</th><th>Official formula</th><th>Working formula</th></tr></thead><tbody>
@@ -341,6 +345,7 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <p>Sucrose concentration in simple syrup is <strong>66.7% (w/v)</strong>.</p>
 <div class="calc-foot">Teacher's Signature: __________________</div>
 </section>
+<div class="calc-blank" aria-label="Facing blank page"></div>
 </div>
 
 <div class="calc-spread" aria-label="Experiment 2 notebook spread, page 8">
@@ -367,9 +372,8 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </section>
 </div>
 
-<div class="calc-spread" aria-label="Experiment 2 simple syrup label">
-<div class="calc-blank" aria-label="Blank white left-hand page"></div>
-<section class="calc-page">
+<div class="calc-spread" aria-label="Experiment 2 simple syrup label on the plain white notebook page">
+<section class="calc-page calc-plain-page">
 <div class="calc-head"><span>Expt. No. 2</span><span>Label</span></div>
 <div class="formula" style="margin-top:20px;line-height:1.8">
 <h3 style="text-align:center">SIMPLE SYRUP (IP) – 100 mL</h3>
@@ -385,6 +389,7 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </div>
 <div class="calc-foot">Label format as shown in notebook</div>
 </section>
+<div class="calc-blank" aria-label="Facing blank page"></div>
 </div>
 
 <div class="calc-spread" aria-label="Experiment 2 notebook spread, page 9">
