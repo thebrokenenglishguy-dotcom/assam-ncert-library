@@ -42,8 +42,8 @@ th{background:#eef4ff}
 footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 @media(max-width:600px){.panel{padding:17px}.experiment-details>summary{grid-template-columns:auto 1fr}.expand-hint{grid-column:2;grid-row:3;text-align:left}}
 
-/* Digital practical-record spread for the opening rules section */
-.rules-spread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+/* Each record spread has a typed ruled page on the left and a plain blank page on the right. */
+.rules-record-spread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
 .rules-page{position:relative;min-height:760px;padding:22px 24px 30px 54px;border:1px solid #cbd5e1;border-radius:5px;background-color:#fff;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#dbe5f0 32px,#dbe5f0 33px);box-shadow:0 4px 14px rgba(20,40,80,.07);overflow:hidden}
 .rules-page:before{content:"";position:absolute;top:0;bottom:0;left:40px;width:1px;background:#e7a2a2}
 .rules-page-head{display:flex;justify-content:space-between;gap:12px;margin:-4px -6px 18px -18px;padding:0 0 10px;border-bottom:1px solid #cbd5e1;font-size:12px;color:#64748b}
@@ -53,7 +53,8 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .rules-list li:before{content:"(" counter(rule,lower-roman) ")";position:absolute;left:0;top:0;font-weight:700;color:#334155}
 .rules-page.continuation .rules-list{counter-reset:rule 9}
 .rules-page-foot{position:absolute;bottom:14px;left:54px;right:24px;border-top:1px solid #cbd5e1;padding-top:7px;text-align:right;color:#64748b;font-size:11px}
-@media(max-width:760px){.rules-spread{grid-template-columns:1fr}.rules-page{min-height:0;padding-bottom:58px}.rules-page-foot{position:static;margin-top:18px}}
+.rules-blank-page{min-height:760px;background:#fff;border:1px solid #e5e7eb;border-radius:5px;box-shadow:0 4px 14px rgba(20,40,80,.04)}
+@media(max-width:760px){.rules-record-spread{grid-template-columns:1fr}.rules-page,.rules-blank-page{min-height:760px}.rules-page-foot{position:absolute;margin-top:0}}
 
 </style>
 </head>
@@ -74,8 +75,8 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 <section class="panel" id="rules-and-regulations">
 <h2>Rules and Regulations</h2>
 <p class="meta">General Pharmacy · B.Pharm First Year Practical Record · Preliminary section (not an experiment)</p>
-<div class="rules-spread" aria-label="Two-page practical record spread: laboratory rules and regulations">
-  <section class="rules-page" aria-label="Rules and Regulations, page 1">
+<div class="rules-record-spread" aria-label="First record spread: written page on the left and blank white page on the right">
+  <section class="rules-page" aria-label="Rules and Regulations, written page 1">
     <div class="rules-page-head"><span>Expt. No. —</span><span>Page No. 1</span></div>
     <h3>General Safety Rules of Laboratory</h3>
     <ol class="rules-list">
@@ -91,7 +92,10 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
     </ol>
     <div class="rules-page-foot">Teacher's Signature: __________________</div>
   </section>
-  <section class="rules-page continuation" aria-label="Rules and Regulations, page 2">
+  <div class="rules-blank-page" aria-label="Blank white page opposite written page 1"></div>
+</div>
+<div class="rules-record-spread" aria-label="Second record spread: written page on the left and blank white page on the right">
+  <section class="rules-page continuation" aria-label="Rules and Regulations, written page 2">
     <div class="rules-page-head"><span>Expt. No. —</span><span>Page No. 2</span></div>
     <h3>General Safety Rules of Laboratory (Continued)</h3>
     <ol class="rules-list">
@@ -107,6 +111,7 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
     </ol>
     <div class="rules-page-foot">Teacher's Signature: __________________</div>
   </section>
+  <div class="rules-blank-page" aria-label="Blank white page opposite written page 2"></div>
 </div>
 </section>
 
