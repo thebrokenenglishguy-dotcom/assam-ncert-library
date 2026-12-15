@@ -104,9 +104,12 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .calc-plain-page .calc-head{position:static;margin-bottom:20px}
 .calc-plain-page .calc-foot{left:25px}
 
-/* Keep the label and report together as a facing-page pair at every screen width. */
-.calc-spread.label-report-spread{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px}
-@media(max-width:760px){.calc-spread.label-report-spread{grid-template-columns:repeat(2,minmax(0,1fr))!important;overflow-x:auto}.calc-spread.label-report-spread>.calc-page{min-width:280px}}
+
+/* Explicitly align the label and report at the same top edge. */
+.calc-spread.label-report-spread{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"label report"!important;align-items:start!important;gap:18px!important}
+.calc-spread.label-report-spread>section:first-child{grid-area:label!important;margin:0!important;align-self:start!important}
+.calc-spread.label-report-spread>section:nth-child(2){grid-area:report!important;margin:0!important;align-self:start!important}
+@media(max-width:760px){.calc-spread.label-report-spread{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"label report"!important;overflow-x:auto}.calc-spread.label-report-spread>section{min-width:280px}}
 </style>
 </head>
 <body>
