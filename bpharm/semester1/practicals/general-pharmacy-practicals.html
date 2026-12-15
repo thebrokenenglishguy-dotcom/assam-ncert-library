@@ -103,6 +103,10 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 .calc-plain-page:before{display:none}
 .calc-plain-page .calc-head{position:static;margin-bottom:20px}
 .calc-plain-page .calc-foot{left:25px}
+
+/* Keep the label and report together as a facing-page pair at every screen width. */
+.calc-spread.label-report-spread{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px}
+@media(max-width:760px){.calc-spread.label-report-spread{grid-template-columns:repeat(2,minmax(0,1fr))!important;overflow-x:auto}.calc-spread.label-report-spread>.calc-page{min-width:280px}}
 </style>
 </head>
 <body>
@@ -367,7 +371,7 @@ footer{text-align:center;color:#64748b;padding:24px 12px;font-size:14px}
 </section>
 </div>
 
-<div class="calc-spread" aria-label="Experiment 2 label and report notebook spread">
+<div class="calc-spread label-report-spread" aria-label="Experiment 2 label and report notebook spread">
 <section class="calc-page calc-plain-page">
 <div class="calc-head"><span>Expt. No. 2</span><span>Label</span></div>
 <div class="formula" style="margin-top:20px;line-height:1.8">
